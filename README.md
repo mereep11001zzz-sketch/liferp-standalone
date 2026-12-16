@@ -2,9 +2,10 @@
 
 Minecraft MOD版とは別に、住民と世界がプレイヤーの行動に反応する面白さを試す独立ゲームの試作。既存のLifeRPとMinepiaは変更しない。エンジンとアート方針は未決定。
 
-- [設計資料集](docs/design/README.md)：世界と遊びに何があり、どう動くか。分野ごとの章で育てる。
-- [実装フェーズ](docs/implementation/README.md)：どんな順で遊べる形にし、何を確認したら次へ進めるか。
-- [最初の設計見本：共同工房（D-001）](docs/design/workshop.md)
+## 2つの入口
+
+- [設定資料集](docs/design/README.md)（`docs/design/`）：世界・人物・遊びの設定、決定理由、合格条件。最初の試作案は [D-001 共同工房](docs/design/workshop.md)。
+- [ゲーム本体](game/README.md)（`game/`）：実行するコード、ゲーム内で使う素材、テスト。作る順番と検証結果は [実装フェーズ](docs/implementation/README.md) に記録する。
 
 **現在地：資料の骨組みと試作範囲を整理。** エンジン選定・ゲーム実装・実機検証は未着手。
 
