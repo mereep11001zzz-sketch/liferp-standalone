@@ -1,3 +1,14 @@
+# LIVS ｜ ヒトリヴ HL-00 r15
+
+**画像　[腹](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/views/F-bare42.png)　[胸・肩](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/views/Fchest5-42.png)　[顔](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/views/Mhead5-42.png)　[全身](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/views/Fall1-0.png)**
+
+**動画　[腹](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/motion/abdomen.mp4)　[胸・肩](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/motion/chest.mp4)　[顔](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/motion/face.mp4)　[全身](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/motion/whole.mp4)**
+
+**[r15のレビューと動画の秒数](docs/design/reviews/HL-00/r15/README.md)** · [全成果物](docs/design/reviews/HL-00/r15/review/INDEX.md) · [原本](docs/design/reviews/HL-00/r15/review/masters.md)
+
+全身の内部審査は未達です。腹部中央とまぶたの縁に限って外皮を生成しました。正式採用はしていません。
+
+---
 # LIVS 第01章 ヒトリヴ ｜ HL-00 r14
 
 **[顔](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/46d664df1a706f167c64993acbc60aef8a2ecd9e/docs/design/reviews/HL-00/r14/views/face-F-40.png)　[胸・肩](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/46d664df1a706f167c64993acbc60aef8a2ecd9e/docs/design/reviews/HL-00/r14/views/match-F-1-40.png)　[膝](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/46d664df1a706f167c64993acbc60aef8a2ecd9e/docs/design/reviews/HL-00/r14/views/match-M-544-90.png)　[全身](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/46d664df1a706f167c64993acbc60aef8a2ecd9e/docs/design/reviews/HL-00/r14/views/distance-near1.png)**

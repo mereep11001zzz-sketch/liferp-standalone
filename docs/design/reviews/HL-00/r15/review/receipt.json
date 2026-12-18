@@ -1,0 +1,83 @@
+{
+ "commit": "b9822d828ef5ddbaef2c6d66c793c36c881b831c",
+ "source": "GitHub raw and media URLs, independent download directory, length and SHA-256",
+ "count": 294,
+ "bytes": 425024582,
+ "blender": "4.4.0 per-file factory startup, disable autoexec. Compare parsed JSON including sample hashes",
+ "reopened": {
+  "M": {
+   "sex": "M",
+   "objects": 1421,
+   "regen_mm": 0.0002447359438519925,
+   "change_mm": 3.0000152587890625,
+   "return_mm": 0.0002447359438519925,
+   "blink": {
+    "174.L": 0.0,
+    "174.R": 0.0,
+    "208.L": 0.0,
+    "208.R": 0.0
+   },
+   "sampleHash": {
+    "1": "228c3a72453273bc48f2bbc1d708dceb0e78323be2e0ba516d54a7803633f5cb",
+    "85": "597a63095620c43dfad429573a56875ac416767cbe7eae23cb0cd51f9af49b90",
+    "90": "ed27a5b65eabfd377d77848fea55c667d6a63b0effceb1427eaf256bdcf0d02d",
+    "111": "0d2d031fd72c615a3ff8ac81cc52a85cc713ee60d159060f02ff069d1a6b08d0",
+    "116": "ed684c9b8d00958aed000842ebc26b47bd457d52560df31a515777fb22271c55",
+    "158": "9542c2fa7c6a7bec9880de0152440dde5f3b48964f726f445e167642e8358d29",
+    "174": "973fa5b74379f977651c788c4496c9c3173b226a4c7a848a06a213b50947bea2",
+    "188": "d08ffad7f867b54e9ffec7cfdc3f055ba3a0588e6ffd943292719e7faa29c1ad",
+    "208": "cf8a61e15198aa3803d0373a76040ad7013f643ad66910e3d621059a29ab0d7f",
+    "214": "9f500bf221da0d89963aca24452fcfb5d1dd1b36df0f4fbd107fd8c11e3d300e",
+    "226": "228c3a72453273bc48f2bbc1d708dceb0e78323be2e0ba516d54a7803633f5cb",
+    "420": "027bef75b6f71de42a180d72e7f9d7f8aa57a9ac5e912d9a2cab34878f63622f",
+    "487": "9be4721915167dbf646e8a568e538011c65ceda618def97baf4c21408f0a31e8",
+    "492": "471f57f2697a03299a13afdd619c246af25e4af8040252ee2a92142494336e4a",
+    "539": "09e228c92e67c47b1c95b44f742ece61a073bacc530dc70fcc3f640b31d7c1b3",
+    "544": "422c07414b08470a6fd42b90d2bcf1c3c43ce238cafd66632f19338ff3e42c7a",
+    "596": "228c3a72453273bc48f2bbc1d708dceb0e78323be2e0ba516d54a7803633f5cb"
+   }
+  },
+  "F": {
+   "sex": "F",
+   "objects": 1647,
+   "regen_mm": 0.00024437892716377974,
+   "change_mm": 3.0000152587890625,
+   "return_mm": 0.00024437892716377974,
+   "blink": {
+    "174.L": 0.0,
+    "174.R": 0.0,
+    "208.L": 0.0,
+    "208.R": 0.0
+   },
+   "sampleHash": {
+    "1": "bd14eb4f6fe1630997211ec4fb364605913ce4a234c221c8662a7e79e86f6bb3",
+    "85": "37356c08cf134855db5a9701c3a2dfa4283aaad41673ac595d90088c5ac22d9d",
+    "90": "64d939f797923166eb532bc1ba5dd413d00056b9e64bf077f3a4738fa4eb05e5",
+    "111": "f979a620e3153f4f923562b398ebf186860d75094f77fd64b8cc8d08a3cc5db1",
+    "116": "35299d9e53314d9d269d51b8d98e051fddfcfdb87a412ff16c7711fe427060f0",
+    "158": "8e514a2b16762a0dc52300deaa94ca6b8fef5dce38cc0d1fac135c542900c44e",
+    "174": "4cb85bd574597776fde425bfd91d963e735698c95be73cea1e7e5681bfbb21cd",
+    "188": "3c3772c09a8e023e4d410b13f8d46c29d1e50abb2c60355bf81877533fcd8317",
+    "208": "030721b5931421b8ecf32cd490218605fd72d4e83f3e8411cda7fdd0950c85de",
+    "214": "d9ef9021aeb58b997558ed8e3e6ff126be576dbb2845a84a85bfcbb2f4d01377",
+    "226": "bd14eb4f6fe1630997211ec4fb364605913ce4a234c221c8662a7e79e86f6bb3",
+    "420": "5571b6100ab90a6d43847a7e618b242b4d29795c4693a3f3c8eb770a150c8a98",
+    "487": "ba6cd94d63011ae0a9bac4f5168e393262fd7288a0624bc77c8c46e67a7d9eaf",
+    "492": "e3e3edab745bd4cb8e1e40236fc46148bb9427aa62c3d3311d8e0a65256e8a46",
+    "539": "69f795e0fde2d14961d6c4d34da84e8ba43349e41aaaef76ca93520a86b9c01d",
+    "544": "30a00e59d274fd900da673e5af6c263fb1d32f1a22435704f882e434ba0c88b5",
+    "596": "bd14eb4f6fe1630997211ec4fb364605913ce4a234c221c8662a7e79e86f6bb3"
+   }
+  }
+ },
+ "images": 200,
+ "videos": {
+  "motion/abdomen.mp4": 42,
+  "motion/chest.mp4": 44,
+  "motion/face.mp4": 39,
+  "motion/knee.mp4": 44,
+  "motion/lids.mp4": 39,
+  "motion/mouth.mp4": 39,
+  "motion/whole.mp4": 66
+ }
+}
