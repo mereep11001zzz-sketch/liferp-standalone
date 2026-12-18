@@ -1,0 +1,76 @@
+{
+ "branch": "codex/hl-00-review",
+ "origin": "4a55b6c55061d574a2f75e7678bee60090d52e75",
+ "payload": "27d50f4a8d1f397bef135c4253c891db60d83173",
+ "sha256Verified": 290,
+ "bytes": 600463342,
+ "realLFS": [
+  {
+   "path": "HL-00_r16_F.blend",
+   "bytes": "204091387",
+   "sha256": "5309dc17fef74c98200b0804ee2096739a4640cea2965fc0fff992c4ea55e380",
+   "download_url": "https://media.githubusercontent.com/media/mereep11001zzz-sketch/livs/27d50f4a8d1f397bef135c4253c891db60d83173/docs/design/reviews/HL-00/r16/HL-00_r16_F.blend"
+  },
+  {
+   "path": "HL-00_r16_M.blend",
+   "bytes": "191048587",
+   "sha256": "f8d96efe3085e59a96d26de80b78d92feebd4c98187552d2859a21742c00bbf7",
+   "download_url": "https://media.githubusercontent.com/media/mereep11001zzz-sketch/livs/27d50f4a8d1f397bef135c4253c891db60d83173/docs/design/reviews/HL-00/r16/HL-00_r16_M.blend"
+  }
+ ],
+ "reopened": [
+  {
+   "master": "HL-00_r16_M.blend",
+   "version": "4.4.0",
+   "internal": 466,
+   "trials": 12,
+   "vertices": 102231,
+   "frames": 140,
+   "maxDev_mm": 0.000139849111784541,
+   "moved_mm": 778.1786499023438,
+   "restore_mm": 0.0,
+   "dependencies": 0
+  },
+  {
+   "master": "HL-00_r16_F.blend",
+   "version": "4.4.0",
+   "internal": 472,
+   "trials": 14,
+   "vertices": 102096,
+   "frames": 140,
+   "maxDev_mm": 0.000139849111784541,
+   "moved_mm": 696.021484375,
+   "restore_mm": 0.0,
+   "dependencies": 0
+  }
+ ],
+ "decodedImages": 178,
+ "movies": [
+  {
+   "name": "motion/axilla.mp4",
+   "decoded": "20"
+  },
+  {
+   "name": "motion/face.mp4",
+   "decoded": "40"
+  },
+  {
+   "name": "motion/hand.mp4",
+   "decoded": "40"
+  },
+  {
+   "name": "motion/legs.mp4",
+   "decoded": "40"
+  },
+  {
+   "name": "motion/lift.mp4",
+   "decoded": "20"
+  },
+  {
+   "name": "motion/palms.mp4",
+   "decoded": "40"
+  }
+ ],
+ "iPhone": "not tested",
+ "game": "not tested"
+}

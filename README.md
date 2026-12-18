@@ -1,3 +1,13 @@
+# LIVS ｜ HL-00 r16　成人全身の部分提出
+
+[![皮膚つきの男女全身](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/27d50f4a8d1f397bef135c4253c891db60d83173/docs/design/reviews/HL-00/r16/views/overview.png)](docs/design/reviews/HL-00/r16/README.md)
+
+[レビュー入口・全身大判と動画](docs/design/reviews/HL-00/r16/README.md)　[編集原本](docs/design/reviews/HL-00/r16/review/masters.md)　[全成果物](docs/design/reviews/HL-00/r16/review/INDEX.md)　[未達と試験](docs/design/reviews/HL-00/r16/verification.md)
+
+脇・表情・握りなどに未達がある。以下は以前のレビュー記録。
+
+---
+
 # LIVS ｜ ヒトリヴ HL-00 r15
 
 **画像　[腹](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/views/F-bare42.png)　[胸・肩](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/views/Fchest5-42.png)　[顔](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/views/Mhead5-42.png)　[全身](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b9822d828ef5ddbaef2c6d66c793c36c881b831c/docs/design/reviews/HL-00/r15/views/Fall1-0.png)**
