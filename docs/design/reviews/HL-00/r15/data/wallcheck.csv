@@ -1,0 +1,121 @@
+k,name,minThickness,riseMin,innerContactPairs,neighbor,join
+M,Rectus 0.L,2.1999912,3.57135,0,Intersection 0.L,399
+M,Rectus 1.L,2.1999912,3.57135,0,Intersection 1.L,390
+M,Rectus 2.L,2.1999912,3.57135,0,Intersection 2.L,284
+M,Rectus 3.L,2.1999912,3.57135,0,Intersection 2.L,326
+M,Rectus pubic attachment.L,2.1999912,3.57135,0,Ischiopubic ring.L,63
+M,Rectus costal slip 1.L,2.1999912,3.57135,0,Costal cartilage 07.L,118
+M,Rectus 0.R,2.1999912,3.57135,0,Intersection 0.R,364
+M,Rectus 1.R,2.1999912,3.57135,0,Intersection 1.R,360
+M,Rectus 2.R,2.1999912,3.57135,0,Intersection 2.R,376
+M,Rectus 3.R,2.1999912,3.57135,0,Intersection 2.R,197
+M,Rectus pubic attachment.R,2.1999912,3.57135,0,Ischiopubic ring.R,61
+M,Rectus costal slip 1.R,2.1999912,3.57135,0,Costal cartilage 07.R,118
+F,Rectus 0.L,2.1999927,3.333252,0,Intersection 0.L,388
+F,Rectus 1.L,2.1999927,3.333252,0,Intersection 1.L,384
+F,Rectus 2.L,2.1999927,3.333252,0,Intersection 2.L,411
+F,Rectus 3.L,2.1999927,3.333252,0,Intersection 2.L,327
+F,Rectus pubic attachment.L,2.1999927,3.333252,0,Ischiopubic ring.L,60
+F,Rectus costal slip 1.L,2.1999927,3.333252,0,Costal cartilage 07.L,74
+F,Rectus 0.R,2.1999927,3.333252,0,Intersection 0.R,371
+F,Rectus 1.R,2.1999927,3.333252,0,Intersection 1.R,347
+F,Rectus 2.R,2.1999927,3.333252,0,Intersection 2.R,387
+F,Rectus 3.R,2.1999927,3.333252,0,Intersection 2.R,199
+F,Rectus pubic attachment.R,2.1999927,3.333252,0,Ischiopubic ring.R,57
+F,Rectus costal slip 1.R,2.1999927,3.333252,0,Costal cartilage 07.R,92
+MU,Rectus 0.L,2.1999912,3.57135,0,Intersection 0.L,401
+MU,Rectus 1.L,2.1999912,3.57135,0,Intersection 1.L,387
+MU,Rectus 2.L,2.1999912,3.57135,0,Intersection 2.L,283
+MU,Rectus 3.L,2.1999912,3.57135,0,Intersection 2.L,322
+MU,Rectus pubic attachment.L,2.1999912,3.57135,0,Ischiopubic ring.L,
+MU,Rectus costal slip 1.L,2.1999912,3.57135,0,Costal cartilage 07.L,
+MU,Rectus 0.R,2.1999912,3.57135,0,Intersection 0.R,366
+MU,Rectus 1.R,2.1999912,3.57135,0,Intersection 1.R,368
+MU,Rectus 2.R,2.1999912,3.57135,0,Intersection 2.R,372
+MU,Rectus 3.R,2.1999912,3.57135,0,Intersection 2.R,193
+MU,Rectus pubic attachment.R,2.1999912,3.57135,0,Ischiopubic ring.R,
+MU,Rectus costal slip 1.R,2.1999912,3.57135,0,Costal cartilage 07.R,
+MV,Rectus 0.L,2.1999912,3.57135,0,Intersection 0.L,401
+MV,Rectus 1.L,2.1999912,3.57135,0,Intersection 1.L,387
+MV,Rectus 2.L,2.1999912,3.57135,0,Intersection 2.L,283
+MV,Rectus 3.L,2.1999912,3.57135,0,Intersection 2.L,322
+MV,Rectus pubic attachment.L,2.1999912,3.57135,0,Ischiopubic ring.L,
+MV,Rectus costal slip 1.L,2.1999912,3.57135,0,Costal cartilage 07.L,
+MV,Rectus 0.R,2.1999912,3.57135,0,Intersection 0.R,366
+MV,Rectus 1.R,2.1999912,3.57135,0,Intersection 1.R,368
+MV,Rectus 2.R,2.1999912,3.57135,0,Intersection 2.R,372
+MV,Rectus 3.R,2.1999912,3.57135,0,Intersection 2.R,193
+MV,Rectus pubic attachment.R,2.1999912,3.57135,0,Ischiopubic ring.R,
+MV,Rectus costal slip 1.R,2.1999912,3.57135,0,Costal cartilage 07.R,
+MW,Rectus 0.L,2.1999912,1.4130249,0,Intersection 0.L,401
+MW,Rectus 1.L,2.1999912,1.4130249,0,Intersection 1.L,387
+MW,Rectus 2.L,2.1999912,1.4130249,0,Intersection 2.L,283
+MW,Rectus 3.L,2.1999912,1.4130249,0,Intersection 2.L,322
+MW,Rectus pubic attachment.L,2.1999912,1.4130249,0,Ischiopubic ring.L,
+MW,Rectus costal slip 1.L,2.1999912,1.4130249,0,Costal cartilage 07.L,
+MW,Rectus 0.R,2.1999912,1.4130249,0,Intersection 0.R,366
+MW,Rectus 1.R,2.1999912,1.4130249,0,Intersection 1.R,368
+MW,Rectus 2.R,2.1999912,1.4130249,0,Intersection 2.R,372
+MW,Rectus 3.R,2.1999912,1.4130249,0,Intersection 2.R,193
+MW,Rectus pubic attachment.R,2.1999912,1.4130249,0,Ischiopubic ring.R,
+MW,Rectus costal slip 1.R,2.1999912,1.4130249,0,Costal cartilage 07.R,
+MY,Rectus 0.L,2.1999912,3.57135,0,Intersection 0.L,405
+MY,Rectus 1.L,2.1999912,3.57135,0,Intersection 1.L,387
+MY,Rectus 2.L,2.1999912,3.57135,0,Intersection 2.L,286
+MY,Rectus 3.L,2.1999912,3.57135,0,Intersection 2.L,326
+MY,Rectus pubic attachment.L,2.1999912,3.57135,0,Ischiopubic ring.L,
+MY,Rectus costal slip 1.L,2.1999912,3.57135,0,Costal cartilage 07.L,
+MY,Rectus 0.R,2.1999912,3.57135,0,Intersection 0.R,366
+MY,Rectus 1.R,2.1999912,3.57135,0,Intersection 1.R,360
+MY,Rectus 2.R,2.1999912,3.57135,0,Intersection 2.R,372
+MY,Rectus 3.R,2.1999912,3.57135,0,Intersection 2.R,194
+MY,Rectus pubic attachment.R,2.1999912,3.57135,0,Ischiopubic ring.R,
+MY,Rectus costal slip 1.R,2.1999912,3.57135,0,Costal cartilage 07.R,
+FU,Rectus 0.L,2.1999927,3.333252,0,Intersection 0.L,390
+FU,Rectus 1.L,2.1999927,3.333252,0,Intersection 1.L,381
+FU,Rectus 2.L,2.1999927,3.333252,0,Intersection 2.L,416
+FU,Rectus 3.L,2.1999927,3.333252,0,Intersection 2.L,332
+FU,Rectus pubic attachment.L,2.1999927,3.333252,0,Ischiopubic ring.L,
+FU,Rectus costal slip 1.L,2.1999927,3.333252,0,Costal cartilage 07.L,
+FU,Rectus 0.R,2.1999927,3.333252,0,Intersection 0.R,370
+FU,Rectus 1.R,2.1999927,3.333252,0,Intersection 1.R,350
+FU,Rectus 2.R,2.1999927,3.333252,0,Intersection 2.R,387
+FU,Rectus 3.R,2.1999927,3.333252,0,Intersection 2.R,192
+FU,Rectus pubic attachment.R,2.1999927,3.333252,0,Ischiopubic ring.R,
+FU,Rectus costal slip 1.R,2.1999927,3.333252,0,Costal cartilage 07.R,
+FV,Rectus 0.L,2.1999927,3.333252,0,Intersection 0.L,390
+FV,Rectus 1.L,2.1999927,3.333252,0,Intersection 1.L,381
+FV,Rectus 2.L,2.1999927,3.333252,0,Intersection 2.L,416
+FV,Rectus 3.L,2.1999927,3.333252,0,Intersection 2.L,332
+FV,Rectus pubic attachment.L,2.1999927,3.333252,0,Ischiopubic ring.L,
+FV,Rectus costal slip 1.L,2.1999927,3.333252,0,Costal cartilage 07.L,
+FV,Rectus 0.R,2.1999927,3.333252,0,Intersection 0.R,370
+FV,Rectus 1.R,2.1999927,3.333252,0,Intersection 1.R,350
+FV,Rectus 2.R,2.1999927,3.333252,0,Intersection 2.R,387
+FV,Rectus 3.R,2.1999927,3.333252,0,Intersection 2.R,192
+FV,Rectus pubic attachment.R,2.1999927,3.333252,0,Ischiopubic ring.R,
+FV,Rectus costal slip 1.R,2.1999927,3.333252,0,Costal cartilage 07.R,
+FW,Rectus 0.L,2.1999927,1.3740234,0,Intersection 0.L,390
+FW,Rectus 1.L,2.1999927,1.3740234,0,Intersection 1.L,381
+FW,Rectus 2.L,2.1999927,1.3740234,0,Intersection 2.L,416
+FW,Rectus 3.L,2.1999927,1.3740234,0,Intersection 2.L,332
+FW,Rectus pubic attachment.L,2.1999927,1.3740234,0,Ischiopubic ring.L,
+FW,Rectus costal slip 1.L,2.1999927,1.3740234,0,Costal cartilage 07.L,
+FW,Rectus 0.R,2.1999927,1.3740234,0,Intersection 0.R,370
+FW,Rectus 1.R,2.1999927,1.3740234,0,Intersection 1.R,350
+FW,Rectus 2.R,2.1999927,1.3740234,0,Intersection 2.R,387
+FW,Rectus 3.R,2.1999927,1.3740234,0,Intersection 2.R,192
+FW,Rectus pubic attachment.R,2.1999927,1.3740234,0,Ischiopubic ring.R,
+FW,Rectus costal slip 1.R,2.1999927,1.3740234,0,Costal cartilage 07.R,
+FY,Rectus 0.L,2.1999927,3.333252,0,Intersection 0.L,387
+FY,Rectus 1.L,2.1999927,3.333252,0,Intersection 1.L,379
+FY,Rectus 2.L,2.1999927,3.333252,0,Intersection 2.L,413
+FY,Rectus 3.L,2.1999927,3.333252,0,Intersection 2.L,329
+FY,Rectus pubic attachment.L,2.1999927,3.333252,0,Ischiopubic ring.L,
+FY,Rectus costal slip 1.L,2.1999927,3.333252,6,Costal cartilage 07.L,
+FY,Rectus 0.R,2.1999927,3.333252,0,Intersection 0.R,364
+FY,Rectus 1.R,2.1999927,3.333252,0,Intersection 1.R,346
+FY,Rectus 2.R,2.1999927,3.333252,0,Intersection 2.R,389
+FY,Rectus 3.R,2.1999927,3.333252,0,Intersection 2.R,196
+FY,Rectus pubic attachment.R,2.1999927,3.333252,0,Ischiopubic ring.R,
+FY,Rectus costal slip 1.R,2.1999927,3.333252,4,Costal cartilage 07.R,

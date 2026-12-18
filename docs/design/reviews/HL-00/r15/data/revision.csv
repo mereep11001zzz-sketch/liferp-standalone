@@ -1,0 +1,705 @@
+adult,F,a,b,trianglePairs_or_maxLidGap,sampleMin
+M,1,Clavicle.L,Acromion.L,32,0.4544
+M,1,Glenoid.L,Humeral head.L,62,0.3047
+M,1,Pectoral tendon.L,Humerus.L,0,4.4194
+M,1,Pectoral fan.L,Humerus.L,0,28.0882
+M,1,Pectoral fan.L,Pectoral tendon.L,323,0.065
+M,1,Deltoid tendon.L,Humerus.L,70,0.0165
+M,1,Pectoral fan.L,Prepectoral fat.L,382,0.1658
+M,1,Clavicle.L,Humeral head.L,0,8.2448
+M,1,Glenoid.L,Scapular blade.L,74,0.0518
+M,1,Pectoral fan.L,Rib 04.L,0,19.9976
+M,1,Pectoral fan.L,Rib 06.L,0,12.6628
+M,1,Iliac fan.L,Femoral head.L,0,2.0592
+M,1,Patella.L,Patellar ligament.L,77,0.074
+M,1,Patella.L,Quadriceps tendon.L,68,0.0209
+M,1,Patellar ligament.L,Tibia.L,54,0.1264
+M,1,Patella.L,Femur.L,0,14.909
+M,1,Patella.L,Tibia.L,0,14.7503
+M,1,Patella.L,Condyle1.L,0,3.0188
+M,1,Patella.L,Condyle-1.L,0,3.382
+M,1,Rectus femoris.L,Femur.L,0,1.0594
+M,1,Vastus lateralis.L,Femur.L,119,0.1208
+M,1,Biceps femoris.L,Femur.L,0,5.4549
+M,1,Semitendinosus.L,Femur.L,47,0.3959
+M,1,Adductor.L,Femur.L,0,11.093
+M,1,Femur.L,Tibia.L,0,23.0
+M,1,Condyle-1.L,Tibia.L,0,7.0187
+M,1,Condyle1.L,Tibia.L,0,7.0187
+M,1,Globe.L,Upper tarsal support.L,0,0.4672
+M,1,Globe.L,Lower tarsal support.L,0,0.4782
+M,1,Globe.L,Orbital walls.L,0,4.7491
+M,1,Globe.L,Maxilla.L,0,3.439
+M,1,Globe.L,Malar fat.L,0,3.9287
+M,1,Globe.L,Frontal process.L,0,1.3413
+M,1,Globe.L,Upper orbicularis.L,0,0.1906
+M,1,Upper vermilion.L,Lower vermilion.L,0,0.0239
+M,1,Lower vermilion.L,Dental arch 1.L,0,7.8818
+M,1,Lid margin.L,65 lanes,9.65804,0.0
+M,1,Costal cartilage 01.L,Sternum,38,0.3035
+M,1,Costal cartilage 02.L,Sternum,35,0.3507
+M,1,Costal cartilage 03.L,Sternum,35,0.3173
+M,1,Costal cartilage 04.L,Sternum,38,0.002
+M,1,Costal cartilage 05.L,Sternum,39,0.2009
+M,1,Costal cartilage 06.L,Sternum,41,0.1405
+M,1,Costal cartilage 07.L,Sternum,28,0.3909
+M,1,Clavicle.R,Acromion.R,32,0.2973
+M,1,Glenoid.R,Humeral head.R,64,0.3046
+M,1,Pectoral tendon.R,Humerus.R,0,4.418
+M,1,Pectoral fan.R,Humerus.R,0,28.0882
+M,1,Pectoral fan.R,Pectoral tendon.R,319,0.0648
+M,1,Deltoid tendon.R,Humerus.R,70,0.0148
+M,1,Pectoral fan.R,Prepectoral fat.R,382,0.1658
+M,1,Clavicle.R,Humeral head.R,0,8.2448
+M,1,Glenoid.R,Scapular blade.R,86,0.3871
+M,1,Pectoral fan.R,Rib 04.R,0,19.9976
+M,1,Pectoral fan.R,Rib 06.R,0,12.6627
+M,1,Iliac fan.R,Femoral head.R,0,2.0592
+M,1,Patella.R,Patellar ligament.R,78,0.0963
+M,1,Patella.R,Quadriceps tendon.R,70,0.0212
+M,1,Patellar ligament.R,Tibia.R,58,0.1266
+M,1,Patella.R,Femur.R,0,14.909
+M,1,Patella.R,Tibia.R,0,14.7503
+M,1,Patella.R,Condyle1.R,0,3.0081
+M,1,Patella.R,Condyle-1.R,0,3.382
+M,1,Rectus femoris.R,Femur.R,0,1.0681
+M,1,Vastus lateralis.R,Femur.R,115,0.1249
+M,1,Biceps femoris.R,Femur.R,0,5.244
+M,1,Semitendinosus.R,Femur.R,48,0.0365
+M,1,Adductor.R,Femur.R,0,11.093
+M,1,Femur.R,Tibia.R,0,23.0
+M,1,Condyle-1.R,Tibia.R,0,7.0187
+M,1,Condyle1.R,Tibia.R,0,7.0187
+M,1,Globe.R,Upper tarsal support.R,0,0.451
+M,1,Globe.R,Lower tarsal support.R,0,0.4563
+M,1,Globe.R,Orbital walls.R,0,4.7493
+M,1,Globe.R,Maxilla.R,0,3.3052
+M,1,Globe.R,Malar fat.R,0,4.0583
+M,1,Globe.R,Frontal process.R,0,1.3413
+M,1,Globe.R,Upper orbicularis.R,0,0.1906
+M,1,Upper vermilion.R,Lower vermilion.R,0,0.0239
+M,1,Lower vermilion.R,Dental arch 1.R,0,7.8818
+M,1,Lid margin.R,65 lanes,9.65804,0.0
+M,1,Costal cartilage 01.R,Sternum,36,0.2587
+M,1,Costal cartilage 02.R,Sternum,35,0.3494
+M,1,Costal cartilage 03.R,Sternum,33,0.3578
+M,1,Costal cartilage 04.R,Sternum,38,0.0302
+M,1,Costal cartilage 05.R,Sternum,39,0.2376
+M,1,Costal cartilage 06.R,Sternum,41,0.1693
+M,1,Costal cartilage 07.R,Sternum,28,0.3803
+M,1,Rectus 0.L,Subcutaneous trunk,0,0.0622
+M,1,Rectus 1.L,Subcutaneous trunk,0,0.0244
+M,1,Rectus 2.L,Subcutaneous trunk,0,0.06
+M,1,Rectus 3.L,Subcutaneous trunk,0,0.0618
+M,90,Clavicle.L,Acromion.L,76,1.1149
+M,90,Glenoid.L,Humeral head.L,64,0.027
+M,90,Pectoral tendon.L,Humerus.L,0,4.3771
+M,90,Pectoral fan.L,Humerus.L,0,25.6551
+M,90,Pectoral fan.L,Pectoral tendon.L,279,0.3421
+M,90,Deltoid tendon.L,Humerus.L,70,0.0166
+M,90,Pectoral fan.L,Prepectoral fat.L,226,0.1303
+M,90,Clavicle.L,Humeral head.L,0,6.0383
+M,90,Glenoid.L,Scapular blade.L,70,0.2686
+M,90,Pectoral fan.L,Rib 04.L,0,19.5424
+M,90,Pectoral fan.L,Rib 06.L,0,11.8367
+M,90,Clavicle.R,Acromion.R,84,0.4984
+M,90,Glenoid.R,Humeral head.R,64,0.027
+M,90,Pectoral tendon.R,Humerus.R,0,4.3833
+M,90,Pectoral fan.R,Humerus.R,0,25.6564
+M,90,Pectoral fan.R,Pectoral tendon.R,291,0.2828
+M,90,Deltoid tendon.R,Humerus.R,70,0.0148
+M,90,Pectoral fan.R,Prepectoral fat.R,226,0.1303
+M,90,Clavicle.R,Humeral head.R,0,6.0383
+M,90,Glenoid.R,Scapular blade.R,90,0.0201
+M,90,Pectoral fan.R,Rib 04.R,0,19.5424
+M,90,Pectoral fan.R,Rib 06.R,0,11.8367
+M,116,Clavicle.L,Acromion.L,77,0.6218
+M,116,Glenoid.L,Humeral head.L,66,0.2257
+M,116,Pectoral tendon.L,Humerus.L,0,3.941
+M,116,Pectoral fan.L,Humerus.L,0,26.9544
+M,116,Pectoral fan.L,Pectoral tendon.L,280,0.3672
+M,116,Deltoid tendon.L,Humerus.L,70,0.0166
+M,116,Pectoral fan.L,Prepectoral fat.L,370,0.0865
+M,116,Clavicle.L,Humeral head.L,0,6.0013
+M,116,Glenoid.L,Scapular blade.L,76,0.0178
+M,116,Pectoral fan.L,Rib 04.L,0,19.5444
+M,116,Pectoral fan.L,Rib 06.L,0,11.5063
+M,116,Clavicle.R,Acromion.R,77,0.2256
+M,116,Glenoid.R,Humeral head.R,68,0.2257
+M,116,Pectoral tendon.R,Humerus.R,0,4.0101
+M,116,Pectoral fan.R,Humerus.R,0,26.9544
+M,116,Pectoral fan.R,Pectoral tendon.R,308,0.2714
+M,116,Deltoid tendon.R,Humerus.R,70,0.0146
+M,116,Pectoral fan.R,Prepectoral fat.R,370,0.0865
+M,116,Clavicle.R,Humeral head.R,0,6.0013
+M,116,Glenoid.R,Scapular blade.R,92,0.0337
+M,116,Pectoral fan.R,Rib 04.R,0,19.5444
+M,116,Pectoral fan.R,Rib 06.R,0,11.5063
+M,420,Iliac fan.L,Femoral head.L,0,2.0592
+M,420,Patella.L,Patellar ligament.L,81,0.0838
+M,420,Patella.L,Quadriceps tendon.L,68,0.0887
+M,420,Patellar ligament.L,Tibia.L,50,0.0597
+M,420,Patella.L,Femur.L,0,23.409
+M,420,Patella.L,Tibia.L,0,20.3513
+M,420,Patella.L,Condyle1.L,0,1.6546
+M,420,Patella.L,Condyle-1.L,0,3.1618
+M,420,Rectus femoris.L,Femur.L,0,0.1133
+M,420,Vastus lateralis.L,Femur.L,123,0.0662
+M,420,Biceps femoris.L,Femur.L,0,8.3866
+M,420,Semitendinosus.L,Femur.L,18,0.2467
+M,420,Adductor.L,Femur.L,0,11.0361
+M,420,Femur.L,Tibia.L,0,11.8316
+M,420,Condyle-1.L,Tibia.L,44,0.2502
+M,420,Condyle1.L,Tibia.L,38,0.0023
+M,420,Iliac fan.R,Femoral head.R,0,2.0592
+M,420,Patella.R,Patellar ligament.R,79,0.1054
+M,420,Patella.R,Quadriceps tendon.R,68,0.2581
+M,420,Patellar ligament.R,Tibia.R,56,0.0456
+M,420,Patella.R,Femur.R,0,26.2413
+M,420,Patella.R,Tibia.R,0,20.8976
+M,420,Patella.R,Condyle1.R,0,2.5335
+M,420,Patella.R,Condyle-1.R,0,2.3341
+M,420,Rectus femoris.R,Femur.R,0,0.3564
+M,420,Vastus lateralis.R,Femur.R,119,0.0755
+M,420,Biceps femoris.R,Femur.R,0,7.8381
+M,420,Semitendinosus.R,Femur.R,0,2.8636
+M,420,Adductor.R,Femur.R,0,10.312
+M,420,Femur.R,Tibia.R,0,7.482
+M,420,Condyle-1.R,Tibia.R,47,0.0791
+M,420,Condyle1.R,Tibia.R,50,0.0007
+M,492,Iliac fan.L,Femoral head.L,0,2.1378
+M,492,Patella.L,Patellar ligament.L,88,0.0587
+M,492,Patella.L,Quadriceps tendon.L,66,0.5681
+M,492,Patellar ligament.L,Tibia.L,58,0.0045
+M,492,Patella.L,Femur.L,0,35.2648
+M,492,Patella.L,Tibia.L,0,27.3428
+M,492,Patella.L,Condyle1.L,0,5.3392
+M,492,Patella.L,Condyle-1.L,0,6.4729
+M,492,Rectus femoris.L,Femur.L,0,0.3087
+M,492,Vastus lateralis.L,Femur.L,121,0.0718
+M,492,Biceps femoris.L,Femur.L,0,11.4771
+M,492,Semitendinosus.L,Femur.L,0,11.2782
+M,492,Adductor.L,Femur.L,0,10.7928
+M,492,Femur.L,Tibia.L,22,1.3734
+M,492,Condyle-1.L,Tibia.L,56,0.2245
+M,492,Condyle1.L,Tibia.L,59,0.2343
+M,492,Iliac fan.R,Femoral head.R,0,2.1378
+M,492,Patella.R,Patellar ligament.R,76,0.0481
+M,492,Patella.R,Quadriceps tendon.R,66,0.5675
+M,492,Patellar ligament.R,Tibia.R,58,0.0047
+M,492,Patella.R,Femur.R,0,35.2717
+M,492,Patella.R,Tibia.R,0,27.3428
+M,492,Patella.R,Condyle1.R,0,5.2927
+M,492,Patella.R,Condyle-1.R,0,6.4774
+M,492,Rectus femoris.R,Femur.R,0,0.3148
+M,492,Vastus lateralis.R,Femur.R,117,0.0715
+M,492,Biceps femoris.R,Femur.R,0,11.4886
+M,492,Semitendinosus.R,Femur.R,0,11.2782
+M,492,Adductor.R,Femur.R,0,10.7928
+M,492,Femur.R,Tibia.R,24,3.1593
+M,492,Condyle-1.R,Tibia.R,74,0.0501
+M,492,Condyle1.R,Tibia.R,51,0.2343
+M,544,Iliac fan.L,Femoral head.L,0,2.1267
+M,544,Patella.L,Patellar ligament.L,88,0.0288
+M,544,Patella.L,Quadriceps tendon.L,67,0.0687
+M,544,Patellar ligament.L,Tibia.L,62,0.0066
+M,544,Patella.L,Femur.L,0,22.7347
+M,544,Patella.L,Tibia.L,0,34.1155
+M,544,Patella.L,Condyle1.L,0,7.506
+M,544,Patella.L,Condyle-1.L,0,8.4306
+M,544,Rectus femoris.L,Femur.L,18,0.5839
+M,544,Vastus lateralis.L,Femur.L,119,0.1178
+M,544,Biceps femoris.L,Femur.L,0,11.6117
+M,544,Semitendinosus.L,Femur.L,0,12.9908
+M,544,Adductor.L,Femur.L,0,10.8363
+M,544,Femur.L,Tibia.L,36,0.3809
+M,544,Condyle-1.L,Tibia.L,92,0.0181
+M,544,Condyle1.L,Tibia.L,97,0.0283
+M,544,Iliac fan.R,Femoral head.R,0,2.1267
+M,544,Patella.R,Patellar ligament.R,80,0.0145
+M,544,Patella.R,Quadriceps tendon.R,67,0.0692
+M,544,Patellar ligament.R,Tibia.R,62,0.054
+M,544,Patella.R,Femur.R,0,22.7347
+M,544,Patella.R,Tibia.R,0,34.1155
+M,544,Patella.R,Condyle1.R,0,7.4065
+M,544,Patella.R,Condyle-1.R,0,8.4306
+M,544,Rectus femoris.R,Femur.R,16,0.5906
+M,544,Vastus lateralis.R,Femur.R,115,0.118
+M,544,Biceps femoris.R,Femur.R,0,11.6107
+M,544,Semitendinosus.R,Femur.R,0,12.9908
+M,544,Adductor.R,Femur.R,0,10.8363
+M,544,Femur.R,Tibia.R,32,0.382
+M,544,Condyle-1.R,Tibia.R,99,0.2112
+M,544,Condyle1.R,Tibia.R,78,0.0282
+M,158,Globe.L,Upper tarsal support.L,0,0.4782
+M,158,Globe.L,Lower tarsal support.L,0,0.3598
+M,158,Globe.L,Orbital walls.L,0,4.7491
+M,158,Globe.L,Maxilla.L,0,3.439
+M,158,Globe.L,Malar fat.L,0,1.8681
+M,158,Globe.L,Frontal process.L,0,1.3413
+M,158,Globe.L,Upper orbicularis.L,0,0.2076
+M,158,Upper vermilion.L,Lower vermilion.L,0,0.0232
+M,158,Lower vermilion.L,Dental arch 1.L,0,7.8818
+M,158,Lid margin.L,65 lanes,8.62274,0.0
+M,158,Globe.R,Upper tarsal support.R,0,0.4512
+M,158,Globe.R,Lower tarsal support.R,0,0.3599
+M,158,Globe.R,Orbital walls.R,0,4.7493
+M,158,Globe.R,Maxilla.R,0,3.3052
+M,158,Globe.R,Malar fat.R,0,1.9366
+M,158,Globe.R,Frontal process.R,0,1.3413
+M,158,Globe.R,Upper orbicularis.R,0,0.2075
+M,158,Upper vermilion.R,Lower vermilion.R,0,0.0232
+M,158,Lower vermilion.R,Dental arch 1.R,0,7.8818
+M,158,Lid margin.R,65 lanes,8.62274,0.0
+M,174,Globe.L,Upper tarsal support.L,0,0.3211
+M,174,Globe.L,Lower tarsal support.L,0,0.3388
+M,174,Globe.L,Orbital walls.L,0,4.7491
+M,174,Globe.L,Maxilla.L,0,3.439
+M,174,Globe.L,Malar fat.L,0,3.9287
+M,174,Globe.L,Frontal process.L,0,1.3413
+M,174,Globe.L,Upper orbicularis.L,0,0.1964
+M,174,Upper vermilion.L,Lower vermilion.L,0,0.0239
+M,174,Lower vermilion.L,Dental arch 1.L,0,7.8818
+M,174,Lid margin.L,65 lanes,0.0,0.0
+M,174,Globe.R,Upper tarsal support.R,0,0.2859
+M,174,Globe.R,Lower tarsal support.R,0,0.3388
+M,174,Globe.R,Orbital walls.R,0,4.7493
+M,174,Globe.R,Maxilla.R,0,3.3052
+M,174,Globe.R,Malar fat.R,0,4.0583
+M,174,Globe.R,Frontal process.R,0,1.3413
+M,174,Globe.R,Upper orbicularis.R,0,0.1928
+M,174,Upper vermilion.R,Lower vermilion.R,0,0.0239
+M,174,Lower vermilion.R,Dental arch 1.R,0,7.8818
+M,174,Lid margin.R,65 lanes,0.0,0.0
+M,188,Globe.L,Upper tarsal support.L,0,0.4672
+M,188,Globe.L,Lower tarsal support.L,0,0.4782
+M,188,Globe.L,Orbital walls.L,0,4.7491
+M,188,Globe.L,Maxilla.L,0,3.439
+M,188,Globe.L,Malar fat.L,0,3.9287
+M,188,Globe.L,Frontal process.L,0,1.3413
+M,188,Globe.L,Upper orbicularis.L,0,0.1906
+M,188,Upper vermilion.L,Lower vermilion.L,0,0.0676
+M,188,Lower vermilion.L,Dental arch 1.L,0,9.07
+M,188,Lid margin.L,65 lanes,9.65804,0.0
+M,188,Globe.R,Upper tarsal support.R,0,0.451
+M,188,Globe.R,Lower tarsal support.R,0,0.4563
+M,188,Globe.R,Orbital walls.R,0,4.7493
+M,188,Globe.R,Maxilla.R,0,3.3052
+M,188,Globe.R,Malar fat.R,0,4.0583
+M,188,Globe.R,Frontal process.R,0,1.3413
+M,188,Globe.R,Upper orbicularis.R,0,0.1906
+M,188,Upper vermilion.R,Lower vermilion.R,0,0.0676
+M,188,Lower vermilion.R,Dental arch 1.R,0,9.07
+M,188,Lid margin.R,65 lanes,9.65804,0.0
+M,208,Globe.L,Upper tarsal support.L,0,0.3211
+M,208,Globe.L,Lower tarsal support.L,0,0.3388
+M,208,Globe.L,Orbital walls.L,0,4.7491
+M,208,Globe.L,Maxilla.L,0,3.439
+M,208,Globe.L,Malar fat.L,0,1.8681
+M,208,Globe.L,Frontal process.L,0,1.3413
+M,208,Globe.L,Upper orbicularis.L,0,0.1964
+M,208,Upper vermilion.L,Lower vermilion.L,0,0.0232
+M,208,Lower vermilion.L,Dental arch 1.L,0,7.8818
+M,208,Lid margin.L,65 lanes,0.0,0.0
+M,208,Globe.R,Upper tarsal support.R,0,0.2859
+M,208,Globe.R,Lower tarsal support.R,0,0.3388
+M,208,Globe.R,Orbital walls.R,0,4.7493
+M,208,Globe.R,Maxilla.R,0,3.3052
+M,208,Globe.R,Malar fat.R,0,1.9366
+M,208,Globe.R,Frontal process.R,0,1.3413
+M,208,Globe.R,Upper orbicularis.R,0,0.1928
+M,208,Upper vermilion.R,Lower vermilion.R,0,0.0232
+M,208,Lower vermilion.R,Dental arch 1.R,0,7.8818
+M,208,Lid margin.R,65 lanes,0.0,0.0
+M,214,Globe.L,Upper tarsal support.L,0,0.478
+M,214,Globe.L,Lower tarsal support.L,0,0.3668
+M,214,Globe.L,Orbital walls.L,0,4.7491
+M,214,Globe.L,Maxilla.L,0,3.439
+M,214,Globe.L,Malar fat.L,0,1.9798
+M,214,Globe.L,Frontal process.L,0,1.3413
+M,214,Globe.L,Upper orbicularis.L,0,0.2067
+M,214,Upper vermilion.L,Lower vermilion.L,0,0.0676
+M,214,Lower vermilion.L,Dental arch 1.L,0,8.6254
+M,214,Lid margin.L,65 lanes,8.6796,0.0
+M,214,Globe.R,Upper tarsal support.R,0,0.4514
+M,214,Globe.R,Lower tarsal support.R,0,0.3668
+M,214,Globe.R,Orbital walls.R,0,4.7493
+M,214,Globe.R,Maxilla.R,0,3.3052
+M,214,Globe.R,Malar fat.R,0,2.0394
+M,214,Globe.R,Frontal process.R,0,1.3413
+M,214,Globe.R,Upper orbicularis.R,0,0.2066
+M,214,Upper vermilion.R,Lower vermilion.R,0,0.0676
+M,214,Lower vermilion.R,Dental arch 1.R,0,8.6254
+M,214,Lid margin.R,65 lanes,8.6796,0.0
+M,226,Globe.L,Upper tarsal support.L,0,0.4672
+M,226,Globe.L,Lower tarsal support.L,0,0.4782
+M,226,Globe.L,Orbital walls.L,0,4.7491
+M,226,Globe.L,Maxilla.L,0,3.439
+M,226,Globe.L,Malar fat.L,0,3.9287
+M,226,Globe.L,Frontal process.L,0,1.3413
+M,226,Globe.L,Upper orbicularis.L,0,0.1906
+M,226,Upper vermilion.L,Lower vermilion.L,0,0.0239
+M,226,Lower vermilion.L,Dental arch 1.L,0,7.8818
+M,226,Lid margin.L,65 lanes,9.65804,0.0
+M,226,Globe.R,Upper tarsal support.R,0,0.451
+M,226,Globe.R,Lower tarsal support.R,0,0.4563
+M,226,Globe.R,Orbital walls.R,0,4.7493
+M,226,Globe.R,Maxilla.R,0,3.3052
+M,226,Globe.R,Malar fat.R,0,4.0583
+M,226,Globe.R,Frontal process.R,0,1.3413
+M,226,Globe.R,Upper orbicularis.R,0,0.1906
+M,226,Upper vermilion.R,Lower vermilion.R,0,0.0239
+M,226,Lower vermilion.R,Dental arch 1.R,0,7.8818
+M,226,Lid margin.R,65 lanes,9.65804,0.0
+F,1,Clavicle.L,Acromion.L,43,0.7991
+F,1,Glenoid.L,Humeral head.L,52,0.0047
+F,1,Pectoral tendon.L,Humerus.L,0,4.4486
+F,1,Pectoral fan.L,Humerus.L,0,21.2515
+F,1,Pectoral fan.L,Pectoral tendon.L,319,0.01
+F,1,Deltoid tendon.L,Humerus.L,72,0.0439
+F,1,Pectoral fan.L,Prepectoral fat.L,354,0.0622
+F,1,Clavicle.L,Humeral head.L,0,7.0268
+F,1,Glenoid.L,Scapular blade.L,78,0.082
+F,1,Pectoral fan.L,Rib 04.L,0,18.0602
+F,1,Pectoral fan.L,Rib 06.L,0,10.7778
+F,1,Iliac fan.L,Femoral head.L,0,2.0774
+F,1,Patella.L,Patellar ligament.L,77,0.074
+F,1,Patella.L,Quadriceps tendon.L,68,0.0209
+F,1,Patellar ligament.L,Tibia.L,54,0.1264
+F,1,Patella.L,Femur.L,0,14.909
+F,1,Patella.L,Tibia.L,0,14.7503
+F,1,Patella.L,Condyle1.L,0,3.0188
+F,1,Patella.L,Condyle-1.L,0,3.382
+F,1,Rectus femoris.L,Femur.L,0,0.4081
+F,1,Vastus lateralis.L,Femur.L,121,0.1337
+F,1,Biceps femoris.L,Femur.L,0,5.3648
+F,1,Semitendinosus.L,Femur.L,47,0.2711
+F,1,Adductor.L,Femur.L,0,10.8871
+F,1,Femur.L,Tibia.L,0,23.0
+F,1,Condyle-1.L,Tibia.L,0,7.0187
+F,1,Condyle1.L,Tibia.L,0,7.0187
+F,1,Globe.L,Upper tarsal support.L,0,0.4672
+F,1,Globe.L,Lower tarsal support.L,0,0.4782
+F,1,Globe.L,Orbital walls.L,0,4.7491
+F,1,Globe.L,Maxilla.L,0,2.9955
+F,1,Globe.L,Malar fat.L,0,3.8871
+F,1,Globe.L,Frontal process.L,0,0.6408
+F,1,Globe.L,Upper orbicularis.L,0,0.1906
+F,1,Upper vermilion.L,Lower vermilion.L,0,0.0239
+F,1,Lower vermilion.L,Dental arch 1.L,0,7.8818
+F,1,Lid margin.L,65 lanes,9.65804,0.0
+F,1,Costal cartilage 01.L,Sternum,14,0.2588
+F,1,Costal cartilage 02.L,Sternum,12,0.2898
+F,1,Costal cartilage 03.L,Sternum,27,0.2995
+F,1,Costal cartilage 04.L,Sternum,34,0.0925
+F,1,Costal cartilage 05.L,Sternum,44,0.0505
+F,1,Costal cartilage 06.L,Sternum,41,0.1668
+F,1,Costal cartilage 07.L,Sternum,31,0.1125
+F,1,Clavicle.R,Acromion.R,43,0.2704
+F,1,Glenoid.R,Humeral head.R,52,0.0047
+F,1,Pectoral tendon.R,Humerus.R,0,4.4472
+F,1,Pectoral fan.R,Humerus.R,0,21.2515
+F,1,Pectoral fan.R,Pectoral tendon.R,313,0.0092
+F,1,Deltoid tendon.R,Humerus.R,74,0.0443
+F,1,Pectoral fan.R,Prepectoral fat.R,354,0.0622
+F,1,Clavicle.R,Humeral head.R,0,7.1868
+F,1,Glenoid.R,Scapular blade.R,94,0.0107
+F,1,Pectoral fan.R,Rib 04.R,0,18.0602
+F,1,Pectoral fan.R,Rib 06.R,0,10.7778
+F,1,Iliac fan.R,Femoral head.R,0,2.0774
+F,1,Patella.R,Patellar ligament.R,78,0.0963
+F,1,Patella.R,Quadriceps tendon.R,70,0.0212
+F,1,Patellar ligament.R,Tibia.R,58,0.1266
+F,1,Patella.R,Femur.R,0,14.909
+F,1,Patella.R,Tibia.R,0,14.7503
+F,1,Patella.R,Condyle1.R,0,3.0081
+F,1,Patella.R,Condyle-1.R,0,3.382
+F,1,Rectus femoris.R,Femur.R,0,0.4088
+F,1,Vastus lateralis.R,Femur.R,115,0.1363
+F,1,Biceps femoris.R,Femur.R,0,5.1662
+F,1,Semitendinosus.R,Femur.R,45,0.1536
+F,1,Adductor.R,Femur.R,0,10.8871
+F,1,Femur.R,Tibia.R,0,23.0
+F,1,Condyle-1.R,Tibia.R,0,7.0187
+F,1,Condyle1.R,Tibia.R,0,7.0187
+F,1,Globe.R,Upper tarsal support.R,0,0.451
+F,1,Globe.R,Lower tarsal support.R,0,0.4563
+F,1,Globe.R,Orbital walls.R,0,4.7492
+F,1,Globe.R,Maxilla.R,0,3.1948
+F,1,Globe.R,Malar fat.R,0,3.9272
+F,1,Globe.R,Frontal process.R,0,0.6047
+F,1,Globe.R,Upper orbicularis.R,0,0.1906
+F,1,Upper vermilion.R,Lower vermilion.R,0,0.0239
+F,1,Lower vermilion.R,Dental arch 1.R,0,7.8818
+F,1,Lid margin.R,65 lanes,9.65804,0.0
+F,1,Costal cartilage 01.R,Sternum,14,0.259
+F,1,Costal cartilage 02.R,Sternum,10,0.2813
+F,1,Costal cartilage 03.R,Sternum,27,0.2813
+F,1,Costal cartilage 04.R,Sternum,34,0.0582
+F,1,Costal cartilage 05.R,Sternum,42,0.1059
+F,1,Costal cartilage 06.R,Sternum,41,0.1964
+F,1,Costal cartilage 07.R,Sternum,31,0.1058
+F,1,Rectus 0.L,Subcutaneous trunk,29,0.0613
+F,1,Rectus 1.L,Subcutaneous trunk,113,0.0579
+F,1,Rectus 2.L,Subcutaneous trunk,51,0.0164
+F,1,Rectus 3.L,Subcutaneous trunk,0,0.0664
+F,90,Clavicle.L,Acromion.L,76,0.6678
+F,90,Glenoid.L,Humeral head.L,54,0.0317
+F,90,Pectoral tendon.L,Humerus.L,0,4.9341
+F,90,Pectoral fan.L,Humerus.L,0,19.5146
+F,90,Pectoral fan.L,Pectoral tendon.L,287,0.4693
+F,90,Deltoid tendon.L,Humerus.L,72,0.0438
+F,90,Pectoral fan.L,Prepectoral fat.L,174,0.177
+F,90,Clavicle.L,Humeral head.L,0,6.0494
+F,90,Glenoid.L,Scapular blade.L,78,0.1632
+F,90,Pectoral fan.L,Rib 04.L,0,17.984
+F,90,Pectoral fan.L,Rib 06.L,0,11.0068
+F,90,Clavicle.R,Acromion.R,86,0.4516
+F,90,Glenoid.R,Humeral head.R,52,0.0317
+F,90,Pectoral tendon.R,Humerus.R,0,4.9334
+F,90,Pectoral fan.R,Humerus.R,0,19.5146
+F,90,Pectoral fan.R,Pectoral tendon.R,323,0.4904
+F,90,Deltoid tendon.R,Humerus.R,74,0.0443
+F,90,Pectoral fan.R,Prepectoral fat.R,174,0.177
+F,90,Clavicle.R,Humeral head.R,0,6.0493
+F,90,Glenoid.R,Scapular blade.R,100,0.1094
+F,90,Pectoral fan.R,Rib 04.R,0,17.984
+F,90,Pectoral fan.R,Rib 06.R,0,11.0068
+F,116,Clavicle.L,Acromion.L,69,1.2061
+F,116,Glenoid.L,Humeral head.L,58,0.1115
+F,116,Pectoral tendon.L,Humerus.L,0,4.5718
+F,116,Pectoral fan.L,Humerus.L,0,21.2823
+F,116,Pectoral fan.L,Pectoral tendon.L,315,0.4092
+F,116,Deltoid tendon.L,Humerus.L,72,0.0439
+F,116,Pectoral fan.L,Prepectoral fat.L,288,0.2991
+F,116,Clavicle.L,Humeral head.L,0,5.9802
+F,116,Glenoid.L,Scapular blade.L,78,0.0188
+F,116,Pectoral fan.L,Rib 04.L,0,18.0683
+F,116,Pectoral fan.L,Rib 06.L,0,11.5175
+F,116,Clavicle.R,Acromion.R,78,0.0289
+F,116,Glenoid.R,Humeral head.R,58,0.1115
+F,116,Pectoral tendon.R,Humerus.R,0,4.601
+F,116,Pectoral fan.R,Humerus.R,0,21.2823
+F,116,Pectoral fan.R,Pectoral tendon.R,357,0.4308
+F,116,Deltoid tendon.R,Humerus.R,74,0.0444
+F,116,Pectoral fan.R,Prepectoral fat.R,288,0.2991
+F,116,Clavicle.R,Humeral head.R,0,5.9802
+F,116,Glenoid.R,Scapular blade.R,100,0.0033
+F,116,Pectoral fan.R,Rib 04.R,0,18.0683
+F,116,Pectoral fan.R,Rib 06.R,0,11.5175
+F,420,Iliac fan.L,Femoral head.L,0,2.0774
+F,420,Patella.L,Patellar ligament.L,81,0.0771
+F,420,Patella.L,Quadriceps tendon.L,68,0.0759
+F,420,Patellar ligament.L,Tibia.L,50,0.0198
+F,420,Patella.L,Femur.L,0,23.1868
+F,420,Patella.L,Tibia.L,0,20.1397
+F,420,Patella.L,Condyle1.L,0,1.7622
+F,420,Patella.L,Condyle-1.L,0,3.2569
+F,420,Rectus femoris.L,Femur.L,12,0.0776
+F,420,Vastus lateralis.L,Femur.L,121,0.1629
+F,420,Biceps femoris.L,Femur.L,0,8.0846
+F,420,Semitendinosus.L,Femur.L,20,0.4079
+F,420,Adductor.L,Femur.L,0,10.4211
+F,420,Femur.L,Tibia.L,0,12.0195
+F,420,Condyle-1.L,Tibia.L,44,0.1611
+F,420,Condyle1.L,Tibia.L,38,0.1226
+F,420,Iliac fan.R,Femoral head.R,0,2.0774
+F,420,Patella.R,Patellar ligament.R,77,0.0255
+F,420,Patella.R,Quadriceps tendon.R,68,0.2574
+F,420,Patellar ligament.R,Tibia.R,56,0.0
+F,420,Patella.R,Femur.R,0,25.6134
+F,420,Patella.R,Tibia.R,0,21.1152
+F,420,Patella.R,Condyle1.R,0,2.8233
+F,420,Patella.R,Condyle-1.R,0,2.4228
+F,420,Rectus femoris.R,Femur.R,12,0.0687
+F,420,Vastus lateralis.R,Femur.R,111,0.0108
+F,420,Biceps femoris.R,Femur.R,0,7.1768
+F,420,Semitendinosus.R,Femur.R,0,3.5564
+F,420,Adductor.R,Femur.R,0,10.7132
+F,420,Femur.R,Tibia.R,0,6.8648
+F,420,Condyle-1.R,Tibia.R,44,0.0023
+F,420,Condyle1.R,Tibia.R,50,0.1113
+F,492,Iliac fan.L,Femoral head.L,0,2.1492
+F,492,Patella.L,Patellar ligament.L,90,0.0004
+F,492,Patella.L,Quadriceps tendon.L,66,0.595
+F,492,Patellar ligament.L,Tibia.L,56,0.0311
+F,492,Patella.L,Femur.L,0,36.237
+F,492,Patella.L,Tibia.L,0,27.1613
+F,492,Patella.L,Condyle1.L,0,5.5084
+F,492,Patella.L,Condyle-1.L,0,6.2482
+F,492,Rectus femoris.L,Femur.L,16,0.2814
+F,492,Vastus lateralis.L,Femur.L,115,0.124
+F,492,Biceps femoris.L,Femur.L,0,11.3044
+F,492,Semitendinosus.L,Femur.L,0,11.6074
+F,492,Adductor.L,Femur.L,0,10.5386
+F,492,Femur.L,Tibia.L,0,4.1947
+F,492,Condyle-1.L,Tibia.L,52,0.0209
+F,492,Condyle1.L,Tibia.L,61,0.0307
+F,492,Iliac fan.R,Femoral head.R,0,2.1492
+F,492,Patella.R,Patellar ligament.R,80,0.0145
+F,492,Patella.R,Quadriceps tendon.R,66,0.5944
+F,492,Patellar ligament.R,Tibia.R,56,0.0314
+F,492,Patella.R,Femur.R,0,36.237
+F,492,Patella.R,Tibia.R,0,27.1613
+F,492,Patella.R,Condyle1.R,0,5.4967
+F,492,Patella.R,Condyle-1.R,0,6.2526
+F,492,Rectus femoris.R,Femur.R,12,0.2725
+F,492,Vastus lateralis.R,Femur.R,111,0.0268
+F,492,Biceps femoris.R,Femur.R,0,11.3183
+F,492,Semitendinosus.R,Femur.R,0,11.6074
+F,492,Adductor.R,Femur.R,0,10.5386
+F,492,Femur.R,Tibia.R,0,4.1947
+F,492,Condyle-1.R,Tibia.R,66,0.0208
+F,492,Condyle1.R,Tibia.R,52,0.0307
+F,544,Iliac fan.L,Femoral head.L,0,2.1463
+F,544,Patella.L,Patellar ligament.L,90,0.0293
+F,544,Patella.L,Quadriceps tendon.L,66,0.0622
+F,544,Patellar ligament.L,Tibia.L,62,0.0091
+F,544,Patella.L,Femur.L,0,42.9114
+F,544,Patella.L,Tibia.L,0,32.7364
+F,544,Patella.L,Condyle1.L,0,7.1345
+F,544,Patella.L,Condyle-1.L,0,7.8549
+F,544,Rectus femoris.L,Femur.L,20,0.3385
+F,544,Vastus lateralis.L,Femur.L,115,0.0491
+F,544,Biceps femoris.L,Femur.L,0,11.6885
+F,544,Semitendinosus.L,Femur.L,0,13.1676
+F,544,Adductor.L,Femur.L,0,10.594
+F,544,Femur.L,Tibia.L,35,0.7003
+F,544,Condyle-1.L,Tibia.L,85,0.0804
+F,544,Condyle1.L,Tibia.L,92,0.0031
+F,544,Iliac fan.R,Femoral head.R,0,2.1463
+F,544,Patella.R,Patellar ligament.R,80,0.0262
+F,544,Patella.R,Quadriceps tendon.R,66,0.0626
+F,544,Patellar ligament.R,Tibia.R,62,0.0786
+F,544,Patella.R,Femur.R,0,42.9114
+F,544,Patella.R,Tibia.R,0,32.7364
+F,544,Patella.R,Condyle1.R,0,7.122
+F,544,Patella.R,Condyle-1.R,0,7.8549
+F,544,Rectus femoris.R,Femur.R,20,0.329
+F,544,Vastus lateralis.R,Femur.R,111,0.0088
+F,544,Biceps femoris.R,Femur.R,0,11.6929
+F,544,Semitendinosus.R,Femur.R,0,13.1676
+F,544,Adductor.R,Femur.R,0,10.594
+F,544,Femur.R,Tibia.R,35,0.9566
+F,544,Condyle-1.R,Tibia.R,100,0.0048
+F,544,Condyle1.R,Tibia.R,73,0.1366
+F,158,Globe.L,Upper tarsal support.L,0,0.4781
+F,158,Globe.L,Lower tarsal support.L,0,0.3598
+F,158,Globe.L,Orbital walls.L,0,4.7491
+F,158,Globe.L,Maxilla.L,0,2.9955
+F,158,Globe.L,Malar fat.L,0,2.0353
+F,158,Globe.L,Frontal process.L,0,0.6408
+F,158,Globe.L,Upper orbicularis.L,0,0.2076
+F,158,Upper vermilion.L,Lower vermilion.L,0,0.023
+F,158,Lower vermilion.L,Dental arch 1.L,0,7.8818
+F,158,Lid margin.L,65 lanes,8.62274,0.0
+F,158,Globe.R,Upper tarsal support.R,0,0.4512
+F,158,Globe.R,Lower tarsal support.R,0,0.3598
+F,158,Globe.R,Orbital walls.R,0,4.7492
+F,158,Globe.R,Maxilla.R,0,3.1948
+F,158,Globe.R,Malar fat.R,0,2.0978
+F,158,Globe.R,Frontal process.R,0,0.6047
+F,158,Globe.R,Upper orbicularis.R,0,0.2075
+F,158,Upper vermilion.R,Lower vermilion.R,0,0.023
+F,158,Lower vermilion.R,Dental arch 1.R,0,7.8818
+F,158,Lid margin.R,65 lanes,8.62274,0.0
+F,174,Globe.L,Upper tarsal support.L,0,0.3211
+F,174,Globe.L,Lower tarsal support.L,0,0.3388
+F,174,Globe.L,Orbital walls.L,0,4.7491
+F,174,Globe.L,Maxilla.L,0,2.9955
+F,174,Globe.L,Malar fat.L,0,3.8871
+F,174,Globe.L,Frontal process.L,0,0.6408
+F,174,Globe.L,Upper orbicularis.L,0,0.1964
+F,174,Upper vermilion.L,Lower vermilion.L,0,0.0239
+F,174,Lower vermilion.L,Dental arch 1.L,0,7.8818
+F,174,Lid margin.L,65 lanes,0.0,0.0
+F,174,Globe.R,Upper tarsal support.R,0,0.2859
+F,174,Globe.R,Lower tarsal support.R,0,0.3388
+F,174,Globe.R,Orbital walls.R,0,4.7492
+F,174,Globe.R,Maxilla.R,0,3.1948
+F,174,Globe.R,Malar fat.R,0,3.9272
+F,174,Globe.R,Frontal process.R,0,0.6047
+F,174,Globe.R,Upper orbicularis.R,0,0.1928
+F,174,Upper vermilion.R,Lower vermilion.R,0,0.0239
+F,174,Lower vermilion.R,Dental arch 1.R,0,7.8818
+F,174,Lid margin.R,65 lanes,0.0,0.0
+F,188,Globe.L,Upper tarsal support.L,0,0.4672
+F,188,Globe.L,Lower tarsal support.L,0,0.4782
+F,188,Globe.L,Orbital walls.L,0,4.7491
+F,188,Globe.L,Maxilla.L,0,2.9955
+F,188,Globe.L,Malar fat.L,0,3.8871
+F,188,Globe.L,Frontal process.L,0,0.6408
+F,188,Globe.L,Upper orbicularis.L,0,0.1906
+F,188,Upper vermilion.L,Lower vermilion.L,0,0.0676
+F,188,Lower vermilion.L,Dental arch 1.L,0,9.0701
+F,188,Lid margin.L,65 lanes,9.65804,0.0
+F,188,Globe.R,Upper tarsal support.R,0,0.451
+F,188,Globe.R,Lower tarsal support.R,0,0.4563
+F,188,Globe.R,Orbital walls.R,0,4.7492
+F,188,Globe.R,Maxilla.R,0,3.1948
+F,188,Globe.R,Malar fat.R,0,3.9272
+F,188,Globe.R,Frontal process.R,0,0.6047
+F,188,Globe.R,Upper orbicularis.R,0,0.1906
+F,188,Upper vermilion.R,Lower vermilion.R,0,0.0676
+F,188,Lower vermilion.R,Dental arch 1.R,0,9.0701
+F,188,Lid margin.R,65 lanes,9.65804,0.0
+F,208,Globe.L,Upper tarsal support.L,0,0.3211
+F,208,Globe.L,Lower tarsal support.L,0,0.3388
+F,208,Globe.L,Orbital walls.L,0,4.7491
+F,208,Globe.L,Maxilla.L,0,2.9955
+F,208,Globe.L,Malar fat.L,0,2.0353
+F,208,Globe.L,Frontal process.L,0,0.6408
+F,208,Globe.L,Upper orbicularis.L,0,0.1964
+F,208,Upper vermilion.L,Lower vermilion.L,0,0.023
+F,208,Lower vermilion.L,Dental arch 1.L,0,7.8818
+F,208,Lid margin.L,65 lanes,0.0,0.0
+F,208,Globe.R,Upper tarsal support.R,0,0.2859
+F,208,Globe.R,Lower tarsal support.R,0,0.3388
+F,208,Globe.R,Orbital walls.R,0,4.7492
+F,208,Globe.R,Maxilla.R,0,3.1948
+F,208,Globe.R,Malar fat.R,0,2.0978
+F,208,Globe.R,Frontal process.R,0,0.6047
+F,208,Globe.R,Upper orbicularis.R,0,0.1928
+F,208,Upper vermilion.R,Lower vermilion.R,0,0.023
+F,208,Lower vermilion.R,Dental arch 1.R,0,7.8818
+F,208,Lid margin.R,65 lanes,0.0,0.0
+F,214,Globe.L,Upper tarsal support.L,0,0.478
+F,214,Globe.L,Lower tarsal support.L,0,0.3668
+F,214,Globe.L,Orbital walls.L,0,4.7491
+F,214,Globe.L,Maxilla.L,0,2.9955
+F,214,Globe.L,Malar fat.L,0,2.142
+F,214,Globe.L,Frontal process.L,0,0.6408
+F,214,Globe.L,Upper orbicularis.L,0,0.2067
+F,214,Upper vermilion.L,Lower vermilion.L,0,0.0676
+F,214,Lower vermilion.L,Dental arch 1.L,0,8.6254
+F,214,Lid margin.L,65 lanes,8.6796,0.0
+F,214,Globe.R,Upper tarsal support.R,0,0.4514
+F,214,Globe.R,Lower tarsal support.R,0,0.3668
+F,214,Globe.R,Orbital walls.R,0,4.7492
+F,214,Globe.R,Maxilla.R,0,3.1948
+F,214,Globe.R,Malar fat.R,0,2.1834
+F,214,Globe.R,Frontal process.R,0,0.6047
+F,214,Globe.R,Upper orbicularis.R,0,0.2066
+F,214,Upper vermilion.R,Lower vermilion.R,0,0.0676
+F,214,Lower vermilion.R,Dental arch 1.R,0,8.6254
+F,214,Lid margin.R,65 lanes,8.6796,0.0
+F,226,Globe.L,Upper tarsal support.L,0,0.4672
+F,226,Globe.L,Lower tarsal support.L,0,0.4782
+F,226,Globe.L,Orbital walls.L,0,4.7491
+F,226,Globe.L,Maxilla.L,0,2.9955
+F,226,Globe.L,Malar fat.L,0,3.8871
+F,226,Globe.L,Frontal process.L,0,0.6408
+F,226,Globe.L,Upper orbicularis.L,0,0.1906
+F,226,Upper vermilion.L,Lower vermilion.L,0,0.0239
+F,226,Lower vermilion.L,Dental arch 1.L,0,7.8818
+F,226,Lid margin.L,65 lanes,9.65804,0.0
+F,226,Globe.R,Upper tarsal support.R,0,0.451
+F,226,Globe.R,Lower tarsal support.R,0,0.4563
+F,226,Globe.R,Orbital walls.R,0,4.7492
+F,226,Globe.R,Maxilla.R,0,3.1948
+F,226,Globe.R,Malar fat.R,0,3.9272
+F,226,Globe.R,Frontal process.R,0,0.6047
+F,226,Globe.R,Upper orbicularis.R,0,0.1906
+F,226,Upper vermilion.R,Lower vermilion.R,0,0.0239
+F,226,Lower vermilion.R,Dental arch 1.R,0,7.8818
+F,226,Lid margin.R,65 lanes,9.65804,0.0
