@@ -1,0 +1,28 @@
+{
+ "stateBytes": 2037,
+ "near": {
+  "vertices": 19902,
+  "triangles": 39800,
+  "poseSamples": 15,
+  "bytes": 866062,
+  "staticBytes": 956276,
+  "ms": 964.7898999974132,
+  "sha256": "98d13269b8767916ec28753a521b2b3bd57d1c572182977238d445f118f7b7e8",
+  "detailMatch": null,
+  "changedSamples": 90,
+  "guard_ms": 1093.5257999954047
+ },
+ "far": {
+  "vertices": 4902,
+  "triangles": 9800,
+  "poseSamples": 15,
+  "bytes": 218153,
+  "staticBytes": 236272,
+  "ms": 659.7112999952515,
+  "sha256": "3e253848811e6d2eca11c54664e8b3dc2471842534ecd684e16106841f677f28",
+  "detailMatch": null,
+  "changedSamples": 100,
+  "guard_ms": 318.8376000034623
+ },
+ "combined_s": 1.9742848000023514
+}

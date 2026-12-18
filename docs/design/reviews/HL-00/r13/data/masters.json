@@ -1,0 +1,26 @@
+{
+ "HL-00_r13_F.blend": {
+  "sha256": "46920e3471968616def823ce31df7755d4cccac3b5a3301483c2f147233556a9",
+  "bytes": 439974447
+ },
+ "HL-00_r13_M.blend": {
+  "sha256": "e43c2be7f745b2479063a5bfb935ed89c705e51fbdad0a640ecfbd791da55ac8",
+  "bytes": 443159755
+ },
+ "HL-00_r13_variants_F.blend": {
+  "sha256": "2edb69c6b56d8e121d70b32778208a8f3c63d3353c595f7f0dd120ae8457ed7e",
+  "bytes": 153000071
+ },
+ "HL-00_r13_variants_M.blend": {
+  "sha256": "bdf183da497febda6eb7eefcb992a6d2d3ef05a8112bffe24a4c9ed15078d60f",
+  "bytes": 153888700
+ },
+ "pilot\\HL-00_r13_F.blend": {
+  "sha256": "bf6ca44abdcd13def80dc9c8bb26810e7fef63258262105a64a6e3c9f36ebcbb",
+  "bytes": 60322716
+ },
+ "pilot\\HL-00_r13_M.blend": {
+  "sha256": "dc4c68471e617b17a87d63e43f0f2e5c1395a56b6cbad26e6ad39f3d4c8372b0",
+  "bytes": 64584290
+ }
+}

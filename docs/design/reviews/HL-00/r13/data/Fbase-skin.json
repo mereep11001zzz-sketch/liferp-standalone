@@ -1,0 +1,92 @@
+{
+ "1": {
+  "maxAbs": 0.0,
+  "kneeP95": 0.0,
+  "unchanged": [
+   "pigment",
+   "grain",
+   "rest_line",
+   "scar"
+  ]
+ },
+ "90": {
+  "maxAbs": 0.7691388328870138,
+  "kneeP95": 0.0,
+  "unchanged": [
+   "pigment",
+   "grain",
+   "rest_line",
+   "scar"
+  ]
+ },
+ "158": {
+  "maxAbs": 0.3810935735702515,
+  "kneeP95": 0.0,
+  "unchanged": [
+   "pigment",
+   "grain",
+   "rest_line",
+   "scar"
+  ]
+ },
+ "188": {
+  "maxAbs": 0.7639622330665589,
+  "kneeP95": 0.0,
+  "unchanged": [
+   "pigment",
+   "grain",
+   "rest_line",
+   "scar"
+  ]
+ },
+ "226": {
+  "maxAbs": 0.0,
+  "kneeP95": 0.0,
+  "unchanged": [
+   "pigment",
+   "grain",
+   "rest_line",
+   "scar"
+  ]
+ },
+ "492": {
+  "maxAbs": 0.4740852117538452,
+  "kneeP95": 0.1774773403008779,
+  "unchanged": [
+   "pigment",
+   "grain",
+   "rest_line",
+   "scar"
+  ]
+ },
+ "544": {
+  "maxAbs": 0.5031610131263733,
+  "kneeP95": 0.24522891819477075,
+  "unchanged": [
+   "pigment",
+   "grain",
+   "rest_line",
+   "scar"
+  ]
+ },
+ "768": {
+  "maxAbs": 0.800000011920929,
+  "kneeP95": 0.0,
+  "unchanged": [
+   "pigment",
+   "grain",
+   "rest_line",
+   "scar"
+  ]
+ },
+ "798": {
+  "maxAbs": 0.0,
+  "kneeP95": 0.0,
+  "unchanged": [
+   "pigment",
+   "grain",
+   "rest_line",
+   "scar"
+  ]
+ }
+}

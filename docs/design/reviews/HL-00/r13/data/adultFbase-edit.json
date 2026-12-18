@@ -1,0 +1,28 @@
+{
+ "clean": {
+  "parts": {},
+  "points": 377007,
+  "surfaceMax": 0.000244140625,
+  "target": 0.000244140625,
+  "far": 0.000244140625,
+  "sameTopology": true
+ },
+ "changed": {
+  "parts": {
+   "Pectoralis.L": 19.52772710315591
+  },
+  "points": 377281,
+  "surfaceMax": 9.529520876423053,
+  "target": 9.529520876423053,
+  "far": 0.000324249267578125,
+  "sameTopology": false
+ },
+ "return": {
+  "parts": {},
+  "points": 377007,
+  "surfaceMax": 0.000244140625,
+  "target": 0.000244140625,
+  "far": 0.000244140625,
+  "sameTopology": true
+ }
+}
