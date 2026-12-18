@@ -1,0 +1,112 @@
+{
+  "payload": "46d664df1a706f167c64993acbc60aef8a2ecd9e",
+  "files": 789,
+  "bytes": 1668471026,
+  "url_read_full": 789,
+  "checkout_full": 789,
+  "tested": "Windows x64 / Blender 4.4.0 / Python 3.12 / FFmpeg",
+  "readback": {
+    "HL-00_r14_F.blend": {
+      "bytes": 448500871,
+      "oid": "aa5f50e6c7c305a064b81e8c0d8b857ecc43124826cb7a9163954522667d7dee",
+      "media_full": true,
+      "lfs_full": true,
+      "Blender": {
+        "k": "Fbase",
+        "parts": 409,
+        "anchors": 43,
+        "skin": 113995,
+        "frames": {
+          "1": "fb8bebf93daea98a7d2322b4b31500377ee8e1993fb7a9aaef97a1e50b7c7388",
+          "90": "bf394de49e1c887979e6c6e1ce49a6b46ac9d2f0f75ac8d7c6baee1ad08039a6",
+          "116": "c63dacce17af07a50fcedd5fc47aa58270dd11344e059351237da656073bef3e",
+          "158": "551c9916a73a43851ecb12053207cea2f016830acef7e0d9b128a51ec7008b26",
+          "174": "3581ee697a2165eaa3c620251e2b200fa5c06f160258c39b7108a05eeeb7736c",
+          "188": "61f969219a549e48e2ba2419dc07d70f426620c253058b2c33ab6cd91839fea8",
+          "208": "242f1350388c9932bf2b39583af2326090b35b8a2d69a7fb157bb76d301fa44d",
+          "226": "fb8bebf93daea98a7d2322b4b31500377ee8e1993fb7a9aaef97a1e50b7c7388",
+          "276": "df465efbcb872e53c68d0c90b9c4ab9c376a6b06a34d4860b31f50f79456ae47",
+          "308": "aff5a919afea672f9462dd3012d2d1081f809120fc637bd16f88608080cedc07",
+          "420": "9fe7a9db7f4b6fc54070f52db80aab350a9f525c9de8531794f4eb14407f1754",
+          "492": "9ee6550069ef5b24a46ea62c83f116c6b4966c4f4a810b1fc75707c27260f7f6",
+          "544": "f228dc77a8e9eba9de5b999503699e9e2ae35a84e40d1e9fa962444b50f31267",
+          "596": "768029d3068cc43615bfab6fe6005dc3097073b931701a5c37594e62aeac5c8b",
+          "698": "336f61d64fe27fd0be16fe996c107ec1ca20478ac6b0ba7a5b4ff919e196910e",
+          "768": "d92f29dfce372e70497b7800f5057b10439acf644ea9f14fb2929aabf15d9636",
+          "798": "898861b3bcd7fad2c525648bb0ba6470a31775aa30ee5b3d57e41017571506f0"
+        },
+        "rebuilt": 437478,
+        "rebuiltSHA": "72af716ea1e4829e296c04ad75c19237b2da5b15ebb06630402bb121c5dbcdb0"
+      }
+    },
+    "HL-00_r14_M.blend": {
+      "bytes": 451153014,
+      "oid": "816ce360df16f01968ffd3f72f072d664d80d439a9b7fe8acad598015937e3f8",
+      "media_full": true,
+      "lfs_full": true,
+      "Blender": {
+        "k": "Mbase",
+        "parts": 405,
+        "anchors": 43,
+        "skin": 113983,
+        "frames": {
+          "1": "994de39ea865e1a0dfe16f634bdfc92e423b1b461c0e5c730bfdfa0e82af38ac",
+          "90": "f155ad604a5508e2d22b5044aa0b6deec4f8fe1255ef84f940631b24a1c1772e",
+          "116": "3b586a7f8fedc4032f8d173ad1b0ceac5710d7068eec04747c082e7f73a24a86",
+          "158": "d60737cc0efa2ab98e8cb017c73bc378784357ef66b1bca2ce74082da0e7f0b3",
+          "174": "2b25e6f5926b6689b14ba61c2632bb0e60f69ab86c6d750c4e6d4614710a5b88",
+          "188": "d056767359a94404ebbfa48228befd287f1a1bf52a713151fa7d22c43a7346b1",
+          "208": "ae612d7a403309071968bc9f89f2955ad1f6eed63238a9b51e13fdfb7f585606",
+          "226": "994de39ea865e1a0dfe16f634bdfc92e423b1b461c0e5c730bfdfa0e82af38ac",
+          "276": "fe8b4dc9c96d0d816769eda9a03f395a8baa2b41f5d6254b69c7b277cba53791",
+          "308": "bd5b86378cfd62ca4ac4d420f59b40db739b2f585682ff3de3bfb9b96e24c5f7",
+          "420": "82b6a7ae2e14d7384367228f21873c5895ad7f385b6d9a8313c223287cdbbfc3",
+          "492": "28d940d4062b33d4b5bc2b447b3966dbb94d92c06552dae8cbf12109cec3685f",
+          "544": "d4de6c00250eddcc87daf9c5187457f3901adbf53a56cd60165542742a5bafc6",
+          "596": "8ac49b4e3fae63b4040298c6bca4d64b0e25fb641f9ab3b640391c055fbbff85",
+          "698": "568817c2045dbe7203d3e803e5026d7d1b4f4b97ac1445c83aaaeac0910acdb1",
+          "768": "7e2a43b65907e94262e2fa2ac8f6f88eae88f34527497cf319bf9aed5c08f4e5",
+          "798": "2c5bb8cc9f348c9652dd8c0816b5d695a5759803635ad1e65563df5ef38835f6"
+        },
+        "rebuilt": 464394,
+        "rebuiltSHA": "901d760d22392f3c47f381af62c69ee6d589b19c4d656c1690fe6baf478dd441"
+      }
+    },
+    "HL-00_r14_variants_F.blend": {
+      "bytes": 200567848,
+      "oid": "4ef2e08381be2524b506336a67f0cfabb7168b4878442111534e9e2a82418365",
+      "media_full": true,
+      "lfs_full": true,
+      "Blender": {
+        "count": 28,
+        "keys": {
+          "FA": 15,
+          "FB": 15
+        }
+      }
+    },
+    "HL-00_r14_variants_M.blend": {
+      "bytes": 184025225,
+      "oid": "686932c9d662b8d7fa911572d8a4b34815f16af155c338783c9201fc456e6391",
+      "media_full": true,
+      "lfs_full": true,
+      "Blender": {
+        "count": 25,
+        "keys": {
+          "MA": 15,
+          "MB": 15
+        }
+      }
+    }
+  },
+  "images": 529,
+  "clips": {
+    "motion/01-arm.mp4": 40,
+    "motion/02-face.mp4": 39,
+    "motion/03-hands.mp4": 83,
+    "motion/04-support.mp4": 48,
+    "motion/05-seat.mp4": 52,
+    "motion/06-response.mp4": 52,
+    "motion/07-reach.mp4": 30
+  }
+}

@@ -1,3 +1,13 @@
+# LIVS 第01章 ヒトリヴ ｜ HL-00 r14
+
+**[顔](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/46d664df1a706f167c64993acbc60aef8a2ecd9e/docs/design/reviews/HL-00/r14/views/face-F-40.png)　[胸・肩](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/46d664df1a706f167c64993acbc60aef8a2ecd9e/docs/design/reviews/HL-00/r14/views/match-F-1-40.png)　[膝](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/46d664df1a706f167c64993acbc60aef8a2ecd9e/docs/design/reviews/HL-00/r14/views/match-M-544-90.png)　[全身](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/46d664df1a706f167c64993acbc60aef8a2ecd9e/docs/design/reviews/HL-00/r14/views/distance-near1.png)**
+
+**[r14 レビュー入口と動画7本](docs/design/reviews/HL-00/r14/README.md)** · [原本4件](docs/design/reviews/HL-00/r14/review/masters.md) · [全成果物](docs/design/reviews/HL-00/r14/review/INDEX.md) · [判定台帳](docs/design/reviews/HL-00/r14/verification.md)
+
+成人男女の新しい内部立体から生成した比較用の外形です。先頭の顔・胸肩・膝の2列は左がr13、右がr14。全身はr14の6例です。未達項目があり、正式採用は保留です。
+
+---
+
 # LIVS ｜ ヒトリヴ HL-00 r13
 
 **[胸](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/pilot-F-40.png)　[全身](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/distance-near1.png)　[顔](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/face-F-40.png)　[全485件の索引](docs/design/reviews/HL-00/r13/review/INDEX.md)**
