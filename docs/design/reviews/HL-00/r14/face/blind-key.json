@@ -1,0 +1,38 @@
+{
+ "M1": [
+  "Mjaw",
+  "Msocket",
+  "Mbase",
+  "Mnose"
+ ],
+ "M2": [
+  "Mdist",
+  "Mfat",
+  "Mmuscle",
+  "Mbase"
+ ],
+ "M3": [
+  "Mdepth",
+  "Mmouth",
+  "Mear",
+  "Mbase"
+ ],
+ "F1": [
+  "Fsocket",
+  "Fnose",
+  "Fbase",
+  "Fjaw"
+ ],
+ "F2": [
+  "Fdist",
+  "Fbase",
+  "Fmuscle",
+  "Ffat"
+ ],
+ "F3": [
+  "Fbase",
+  "Fdepth",
+  "Fear",
+  "Fmouth"
+ ]
+}

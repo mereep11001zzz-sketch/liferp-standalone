@@ -1,0 +1,152 @@
+{
+ "M01": [
+  "Mtall",
+  "Mshort",
+  "Mbase"
+ ],
+ "F01": [
+  "Fbase",
+  "Fshort",
+  "Ftall"
+ ],
+ "M02": [
+  "Mtorso",
+  "Mlongleg",
+  "Mbase"
+ ],
+ "F02": [
+  "Ftorso",
+  "Flongleg",
+  "Fbase"
+ ],
+ "M03": [
+  "Mframe",
+  "Mhip",
+  "Mbase"
+ ],
+ "F03": [
+  "Fbase",
+  "Fhip",
+  "Fframe"
+ ],
+ "M04": [
+  "Mfat",
+  "Mbase",
+  "Mmuscle"
+ ],
+ "F04": [
+  "Ffat",
+  "Fmuscle",
+  "Fbase"
+ ],
+ "M05": [
+  "Mdeposit",
+  "Mlegmuscle",
+  "Mbase"
+ ],
+ "F05": [
+  "Flegmuscle",
+  "Fdeposit",
+  "Fbase"
+ ],
+ "M06": [
+  "MA",
+  "MB",
+  "Mbase"
+ ],
+ "F06": [
+  "Fbase",
+  "FB",
+  "FA"
+ ],
+ "M07": [
+  "MQ",
+  "MP",
+  "Mbase"
+ ],
+ "F07": [
+  "Fbase",
+  "FP",
+  "FQ"
+ ],
+ "M08": [
+  "Mbase",
+  "MP",
+  "Mnose"
+ ],
+ "F08": [
+  "Fbase",
+  "Fnose",
+  "FP"
+ ],
+ "M09": [
+  "Mbase",
+  "Mlegmuscle",
+  "Mmuscle"
+ ],
+ "F09": [
+  "Fbase",
+  "Flegmuscle",
+  "Fmuscle"
+ ],
+ "M10": [
+  "Mfat",
+  "Mdeposit",
+  "Mbase"
+ ],
+ "F10": [
+  "Fbase",
+  "Fdeposit",
+  "Ffat"
+ ],
+ "M11": [
+  "Mspan",
+  "Mdeep",
+  "Mbase"
+ ],
+ "F11": [
+  "Fdeep",
+  "Fbase",
+  "Fspan"
+ ],
+ "M12": [
+  "Mpelvis",
+  "Mbase",
+  "Mforelimb"
+ ],
+ "F12": [
+  "Fforelimb",
+  "Fpelvis",
+  "Fbase"
+ ],
+ "M13": [
+  "Mjaw",
+  "Mbase",
+  "Morbit"
+ ],
+ "F13": [
+  "Fbase",
+  "Forbit",
+  "Fjaw"
+ ],
+ "M14": [
+  "Mbase",
+  "Mnose",
+  "Mmass"
+ ],
+ "F14": [
+  "Fnose",
+  "Fmass",
+  "Fbase"
+ ],
+ "M15": [
+  "Mbase",
+  "Mslope",
+  "Mbias"
+ ],
+ "F15": [
+  "Fslope",
+  "Fbase",
+  "Fbias"
+ ]
+}

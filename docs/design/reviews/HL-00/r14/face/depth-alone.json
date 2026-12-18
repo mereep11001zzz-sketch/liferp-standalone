@@ -1,0 +1,22 @@
+[
+ {
+  "k": "Fsingle",
+  "socket": 1.45,
+  "eye_l": 1.45,
+  "eye_r": 1.45,
+  "jawPivot": 0.0,
+  "surface": 1.5625881638091679,
+  "jawSurface": 0.0,
+  "eyeSurface": 1.5625881638091679
+ },
+ {
+  "k": "Msingle",
+  "socket": 1.45,
+  "eye_l": 1.45,
+  "eye_r": 1.45,
+  "jawPivot": 0.0,
+  "surface": 1.571546248459907,
+  "jawSurface": 0.0,
+  "eyeSurface": 1.571546248459907
+ }
+]

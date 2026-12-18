@@ -1,0 +1,39 @@
+Mbase near blink 174 0.96484375
+Mbase near blink 208 0.20703125
+Mbase near blink 174 0.96484375
+Mbase near blink 208 0.20703125
+Mbase near 1232
+Mbase far blink 174 0.5546875
+Mbase far blink 208 0.51953125
+Mbase far blink 174 0.5546875
+Mbase far blink 208 0.51953125
+Mbase far 365
+Fbase near blink 174 0.80078125
+Fbase near blink 208 0.78515625
+Fbase near blink 174 0.80078125
+Fbase near blink 208 0.78515625
+Fbase near 1311
+Fbase far blink 174 0.74609375
+Fbase far blink 208 0.5234375
+Fbase far blink 174 0.74609375
+Fbase far blink 208 0.5234375
+Fbase far 367
+MA near blink 208 0.84375
+MA near 620
+MA far blink 208 0.6484375
+MA far 223
+MB near blink 208 0.0703125
+MB near 730
+MB far blink 208 0.609375
+MB far 213
+FA near blink 208 0.93359375
+FA near 656
+FA far blink 208 0.38671875
+FA far 253
+FB near blink 208 0.9609375
+FB near 577
+FB far blink 208 0.46875
+FB far 222
+Blender 4.4.0 (hash 05377985c527 built 2025-03-18 03:22:03)
+
+Blender quit

@@ -1,0 +1,28 @@
+{
+ "Mmass": [
+  "Mquad",
+  "Msubcutaneous"
+ ],
+ "Mbone": [
+  "Mreference",
+  "Mframe"
+ ],
+ "Mfat": [
+  "Mshift",
+  "Mfat",
+  "Mreference"
+ ],
+ "Fmass": [
+  "Fquad",
+  "Fsubcutaneous"
+ ],
+ "Fbone": [
+  "Freference",
+  "Fframe"
+ ],
+ "Ffat": [
+  "Freference",
+  "Ffat",
+  "Fshift"
+ ]
+}

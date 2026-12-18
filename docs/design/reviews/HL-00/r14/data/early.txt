@@ -1,0 +1,38 @@
+Mbase 1
+Mbase 90
+Mbase 116
+Mbase 158
+Mbase 174
+Mbase 188
+Mbase 208
+Mbase 214
+Mbase 248
+Mbase 276 minPad:0.260
+Mbase 308 minPad:0.260
+Mbase 340 minPad:0.260
+Mbase 420 feet:56.104 sole:-24.012 drift:134.000 gap:285.361
+Mbase 444 feet:56.104 sole:-24.012 drift:134.000 gap:285.361
+Mbase 468 feet:80.560 sole:-67.294 drift:160.105 gap:185.192
+Mbase 492 feet:-130.900 sole:-226.548 drift:266.998 gap:3.522
+Mbase 544 feet:-148.101 sole:-345.685 drift:140.478 gap:-186.516
+reach Mbase 95.55 slack 57.84 tilts [87. 42. 56.]
+Mbase 768 target:0.160
+Fbase 1
+Fbase 90
+Fbase 116
+Fbase 158
+Fbase 174
+Fbase 188
+Fbase 208
+Fbase 214
+Fbase 248
+Fbase 276 minPad:0.260
+Fbase 308 minPad:0.260
+Fbase 340 minPad:0.260
+Fbase 420 feet:21.936 sole:-0.009 drift:0.000 gap:273.948
+Fbase 444 feet:21.732 sole:-0.015 drift:0.000 gap:275.595
+Fbase 468 feet:112.815 sole:-0.015 drift:0.000 gap:253.997
+Fbase 492 feet:53.145 sole:-0.015 drift:0.000 gap:95.758
+Fbase 544 feet:-14.269 sole:-0.015 drift:0.000 gap:0.026
+reach Fbase 97.9 slack 52.46 tilts [89. 41. 57.]
+Fbase 768 target:0.160

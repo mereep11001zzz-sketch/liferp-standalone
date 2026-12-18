@@ -1,0 +1,198 @@
+{
+ "width": 1280,
+ "height": 720,
+ "keys": [
+  1,
+  90,
+  116,
+  158,
+  188,
+  208,
+  276,
+  308,
+  420,
+  444,
+  468,
+  492,
+  544,
+  554,
+  596
+ ],
+ "swap": [
+  276,
+  308,
+  420,
+  444,
+  468,
+  492,
+  544,
+  554,
+  596,
+  1,
+  90,
+  116,
+  158,
+  188,
+  208
+ ],
+ "ids": [
+  "Mbase",
+  "Fbase",
+  "MA",
+  "MB",
+  "FA",
+  "FB"
+ ],
+ "warmup": 20,
+ "steady": 120,
+ "trials": {
+  "near-1-shared-sync": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82583552,
+   "preload_ms": null
+  },
+  "near-1-shared-prepared": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82493440,
+   "preload_ms": 14.7332
+  },
+  "near-1-varied-sync": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82636800,
+   "preload_ms": null
+  },
+  "near-1-varied-prepared": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82616320,
+   "preload_ms": 14.9195
+  },
+  "near-6-shared-sync": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82649088,
+   "preload_ms": null
+  },
+  "near-6-shared-prepared": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82780160,
+   "preload_ms": 13.5807
+  },
+  "near-6-varied-sync": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82792448,
+   "preload_ms": null
+  },
+  "near-6-varied-prepared": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82685952,
+   "preload_ms": 13.4292
+  },
+  "far-1-shared-sync": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82436096,
+   "preload_ms": null
+  },
+  "far-1-shared-prepared": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82497536,
+   "preload_ms": 5.686999999999999
+  },
+  "far-1-varied-sync": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82587648,
+   "preload_ms": null
+  },
+  "far-1-varied-prepared": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82673664,
+   "preload_ms": 5.5579
+  },
+  "far-6-shared-sync": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82735104,
+   "preload_ms": null
+  },
+  "far-6-shared-prepared": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82726912,
+   "preload_ms": 6.1338
+  },
+  "far-6-varied-sync": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82558976,
+   "preload_ms": null
+  },
+  "far-6-varied-prepared": {
+   "driver": {
+    "GL_VENDOR": "NVIDIA Corporation",
+    "GL_RENDERER": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+    "GL_VERSION": "3.3.0 NVIDIA 621.47"
+   },
+   "base_RSS_B": 82665472,
+   "preload_ms": 4.789899999999999
+  }
+ },
+ "contacts": 240,
+ "failed_contacts": 0,
+ "unaffected_checks": 600,
+ "different_output": 240
+}
