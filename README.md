@@ -1,3 +1,41 @@
+# LIVS ｜ ヒトリヴ HL-00 r13
+
+**[胸](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/pilot-F-40.png)　[全身](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/distance-near1.png)　[顔](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/face-F-40.png)　[全485件の索引](docs/design/reviews/HL-00/r13/review/INDEX.md)**
+
+[編集原本8件・サイズ・SHA-256](docs/design/reviews/HL-00/r13/review/masters.md)　[動画7本](docs/design/reviews/HL-00/r13/review/motion.md)　[判定表](docs/design/reviews/HL-00/r13/verification.md)
+
+**レビュー用・採用保留**　膝、胸から脇、顔と肉付きの識別に要修正箇所があります。斜め前129°は未達。ゲーム本体での負荷は未検証です。
+
+### 胸と肩
+
+左がr12、右がr13の先行試験です。画像をタップすると原寸で開けます。
+
+[![女性の胸郭と肩を同じ角度で比較](docs/design/reviews/HL-00/r13/views/pilot-F-40.png)](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/pilot-F-40.png)
+
+[男性](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/pilot-M-40.png)　[胸部3条件](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/sizes-F-40.png)　[挙上の動画 1.0〜2.3秒](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/motion/01-shoulder.mp4)
+
+### 全身
+
+同じ床と縮尺で、左から男性3人、女性3人。身長、肩、骨盤、大腿の違いを見比べてください。
+
+[![r13の成人6人を同じ尺度で比較](docs/design/reviews/HL-00/r13/views/distance-near1.png)](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/distance-near1.png)
+
+[男性の前後比較](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/body-M-0.png)　[女性の前後比較](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/body-F-0.png)　[立ち座り 1.1〜2.7秒](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/motion/05-seat.mp4)
+
+### 顔
+
+左がr12、右がr13。まぶた、口角、顎から首へのつながりを確認できます。
+
+[![顔を斜め前から比較](docs/design/reviews/HL-00/r13/views/face-F-40.png)](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/face-F-40.png)
+
+[男性](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/face-M-40.png)　[顔立ち3条件](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/views/set-F07-42.png)　[表情の動画 1.2〜3.8秒](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/b27bc9e0bbe665472a7888b23595ff1cd23f8a2c/docs/design/reviews/HL-00/r13/motion/02-face.mp4)
+
+[制作時のレビューと全動画の秒数](docs/design/reviews/HL-00/r13/production-index.md) ・ [解剖の根拠](docs/design/reviews/HL-00/r13/anatomy.md) ・ [入力値](docs/design/reviews/HL-00/r13/inputs.md) ・ [再現手順](docs/design/reviews/HL-00/r13/reproduce.md) ・ [軽量出力と負荷](docs/design/reviews/HL-00/r13/runtime.md) ・ [取得と照合](docs/design/reviews/HL-00/r13/review/INDEX.md)
+
+画像はPNG、動画は音声なしのMP4です。iPhone実機での操作は未確認です。
+
+---
+
 # LIVS（リヴズ）
 
 Minecraft MOD版とは別に、Livと世界がプレイヤーの行動に反応する面白さを軸にした独立ゲームの企画。既存のMinecraft版LifeRPとMinepiaは変更しない。エンジンとアート方針は未決定。
