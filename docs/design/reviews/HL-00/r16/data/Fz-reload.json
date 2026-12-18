@@ -1,0 +1,12 @@
+{
+ "master": "HL-00_r16_F.blend",
+ "version": "4.4.0",
+ "internal": 472,
+ "trials": 14,
+ "vertices": 102096,
+ "frames": 140,
+ "maxDev_mm": 0.000139849111784541,
+ "moved_mm": 696.021484375,
+ "restore_mm": 0.0,
+ "dependencies": 0
+}

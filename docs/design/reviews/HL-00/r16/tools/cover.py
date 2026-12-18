@@ -34,7 +34,7 @@ def metric(f,coords,sigma):
  g=sample(f,coords,target);g=gaussian_filter(g,[sigma/(x[1]-x[0]) for x in target],truncate=2.7)
  return sample(g,target,coords)
 def core(r,xyz):
- engine=ct.CDLL(str(Path(__file__).parent/'join.dll')).raster
+ engine=ct.CDLL(str(work/'join.dll')).raster
  engine.argtypes=[ct.c_void_p]*7+[ct.c_int]*2+[ct.c_float]*2+[ct.c_int]
  engine.restype=None
  field=np.full(tuple(map(len,xyz[::-1])),75,'f')
