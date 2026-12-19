@@ -51,6 +51,11 @@ class Rig:
  def pose(self,i):
   f,p,q=phase(i);r=self.r;j=r.j;sh=(f==0);F=r.f
   bend=A(0,(110 if F else 101),-188 if F else -206)*p*(f==7)
+  if f==6:
+   # The right ankle sets a level base during abduction. The left foot then lifts.
+   h=j['hip.R'];l=j['ankle.R']
+   rot=M(h,A(0,17*D*S(q,0,5)*S(q,11,7),0))
+   bend[2]=l[2]-vec(rot,l)[2]
   inc=(.50 if f==8 else .38 if f==7 else 0)*p
   root=M(shift=bend);torso=root@M(j['lumbar'],A(inc,0,0))
   transforms={'Pelvis':root,'Spine':torso,'Neck':torso@M(j['neck'],A(-inc*.43,0,0))}
@@ -86,7 +91,7 @@ class Rig:
      thigh=M(H,upper,bend);shin=M(K,lower,knee-K);foot=M()
      cap=M(K,.56*upper+.44*lower,knee-K+A(0,-4*p,-5*p))
     elif f==6:
-     thigh=M(H,D*A(-37*S(q,8,13)*S(q,19,15)*(s==1),-s*17*S(q,0,5)*S(q,11,7)-s*5*S(q,8,13)*S(q,19,15)*(s==1),0));shin=foot=cap=thigh
+     thigh=root@M(H,D*A(-37*S(q,8,13)*S(q,19,15)*(s==1),-s*17*S(q,0,5)*S(q,11,7)-s*5*S(q,8,13)*S(q,19,15)*(s==1),0));shin=cap=thigh;foot=M(shift=vec(thigh,L)-L)
     else:thigh=shin=foot=cap=root
     transforms.update({'Thigh'+t:thigh,'Shin'+t:shin,'Foot'+t:foot,'Toe'+t:foot,'Patella'+t:cap})
   return transforms
@@ -116,7 +121,7 @@ def sleeve(r,v,t,s,B):
  L=diags(B.sum(1).A1)-B
  p[select]=spsolve(L[select][:,select]+diags(np.full(len(select),.0045)),.0045*w[select]-L[select]@p)
  return np.clip(p,0,1)
-def binding(rig,v,t):
+def binding(rig,v,t,channels=5):
  r=rig.r;j=r.j;x,y,z=v.T
  edge=np.unique(np.sort(np.c_[t.ravel(),np.roll(t,1,1).ravel()],1),axis=0)
  i,h=edge.T;g=1/np.maximum(.25,length(v[i]-v[h]))
@@ -156,15 +161,16 @@ def binding(rig,v,t):
   from face import driven
   driven(r,v,weights,shapes)
  full=np.stack([weights.get(n,np.zeros(len(v))) for n in rig.b],1);full/=np.maximum(1.e-9,full.sum(1))[:,None]
- ix=np.argsort(full,axis=1)[:,-5:];q=np.take_along_axis(full,ix,axis=1);q/=q.sum(1,keepdims=True)
+ ix=np.argsort(full,axis=1)[:,-channels:];q=np.take_along_axis(full,ix,axis=1);q/=q.sum(1,keepdims=True)
  return dict(indices=ix.astype('i'),weights=q.astype('f'),**{n:b.astype('f') for n,b in shapes.items()})
-def bind(k):
+def bind(k,channels=5):
  r=load(k);rig=Rig(r);d=r.root
  g=np.load(d/('skin.npz' if rig.full else 'base.npz'))
  frames=list(range(180)) if rig.full else [0,24,28,39,164,168,179]
+ if rig.full:frames=sorted(frames+[i+u/4 for i in range(120,159) for u in [1,2,3]])
  track={f:rig.pose(f) for f in frames}
  save(d/'bones.json',dict(bones=rig.b,track=track))
- w=binding(rig,g['v'],g['t'])
+ w=binding(rig,g['v'],g['t'],channels)
  np.savez(d/'bind.npz',**w)
  print('bound',k,len(rig.b),len(g['v']),flush=True)
 if __name__=='__main__':

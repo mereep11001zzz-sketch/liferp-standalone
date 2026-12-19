@@ -1,0 +1,35 @@
+{
+ "gpu": "NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2",
+ "api": "3.3.0 NVIDIA 621.47",
+ "setupMs": 290.6685,
+ "vramBefore": 2354,
+ "rssBefore": 112.9,
+ "MzNear": [
+  43.030899999999995,
+  43866,
+  5786480
+ ],
+ "MzFar": [
+  14.9193,
+  21180,
+  2791928
+ ],
+ "FzNear": [
+  17.5624,
+  42811,
+  5647220
+ ],
+ "FzFar": [
+  15.4598,
+  21591,
+  2846180
+ ],
+ "vramLoaded": 2516,
+ "rssLoaded": 144.2,
+ "firstFrame": [
+  0.2088,
+  1.691648,
+  2.7959
+ ],
+ "vramEnd": 2616
+}

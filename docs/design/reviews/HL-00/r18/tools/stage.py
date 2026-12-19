@@ -35,8 +35,8 @@ def make(k):
  bpy.ops.object.mode_set(mode='OBJECT')
  rest={b.name:b.matrix_local.copy() for b in data.bones};last={}
  for frame,p in cfg['track'].items():
-  i=int(frame)
-  if i==0 or (i%20==0) or (i%20==19):bpy.context.scene.timeline_markers.new(['Reach','Elbow','Twist','Grasp','Blink','Jaw','Abduct','Knees','Spine'][i//20],frame=i)
+  i=float(frame)
+  if i==0 or (i%20==0) or (i%20==19):bpy.context.scene.timeline_markers.new(['Reach','Elbow','Twist','Grasp','Blink','Jaw','Abduct','Knees','Spine'][int(i//20)],frame=int(i))
   for n,t in p.items():
    t=np.array(t);t[:3,3]*=.001;p[n]=Matrix(t)
    parent=bones[n]['parent'];local=rest[n].inverted()@(p[parent].inverted()@p[n] if parent else p[n])@rest[n]

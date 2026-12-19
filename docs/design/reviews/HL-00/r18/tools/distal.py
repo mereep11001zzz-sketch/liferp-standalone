@@ -19,12 +19,11 @@ def finishWeights(weights,v,r,s,t,w):
   tot+=local*mix
  weights['Palm'+t]=hand-tot
  depth=r.H-z;leg=S(depth,-78,189)*S(abs(x),222,190)
- cut=S(depth,108,195)
- leg*=S(s*x,-71,71)*(1-cut)+cut*(s*x>0)
+ cut=S(depth,123,219)
+ leg*=S(s*x,-79,79)*(1-cut)+cut*(s*x>0)
  K=j['knee'+t];cap=G(z-K[2],37)*S(-y,22,55)*.73
  calf=S(z-K[2],85,-92);ft=S(z,162,56);toe=S(-y,116,160)
  weights['Thigh'+t]=leg*(1-cap)*(1-calf)
  weights['Patella'+t]=leg*cap
  weights['Shin'+t]=leg*(1-cap)*calf*(1-ft)
  weights['Foot'+t]=leg*ft*(1-toe);weights['Toe'+t]=leg*ft*toe
-

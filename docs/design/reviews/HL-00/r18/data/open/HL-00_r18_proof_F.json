@@ -1,0 +1,92 @@
+{
+ "Fp": {
+  "bones": 17,
+  "verts": 31071,
+  "returnMM": 0.0,
+  "editMM": 12.227648735046387,
+  "resetMM": 0.0,
+  "reverseBytes": true,
+  "sha": {
+   "0": "17cfb0e9ffaeda60d3ad8b7952d55885684a2d211c27d2880b1a0ac1081d6a91",
+   "28": "fafc69e3a8a4c2b3091ff882d0f80e14aee86a52d8ecc0b04e220abf50a5c928",
+   "39": "17cfb0e9ffaeda60d3ad8b7952d55885684a2d211c27d2880b1a0ac1081d6a91",
+   "168": "3b809eb425c3afe6623cbfda4b14b945355f7b2ab06dede41eca272db93e4512",
+   "179": "17cfb0e9ffaeda60d3ad8b7952d55885684a2d211c27d2880b1a0ac1081d6a91"
+  }
+ },
+ "Fpm": {
+  "bones": 17,
+  "verts": 31071,
+  "returnMM": 0.0,
+  "editMM": 12.227364540100098,
+  "resetMM": 0.0,
+  "reverseBytes": true,
+  "sha": {
+   "0": "610156cb4f6ae66cad04c1f6b7c952f9e2a7e33dc21ee6ab02101f2d13464435",
+   "28": "e0b4e5d58f474685b786f517b24eba6b729b1b0b7f89150fce6bb6dc76f82e64",
+   "39": "610156cb4f6ae66cad04c1f6b7c952f9e2a7e33dc21ee6ab02101f2d13464435",
+   "168": "44f81d21383597139bbcd377ba794bb3ef214694aed730e2567f953a9b207ad3",
+   "179": "610156cb4f6ae66cad04c1f6b7c952f9e2a7e33dc21ee6ab02101f2d13464435"
+  }
+ },
+ "Fpf": {
+  "bones": 17,
+  "verts": 31087,
+  "returnMM": 0.0,
+  "editMM": 12.220898628234863,
+  "resetMM": 0.0,
+  "reverseBytes": true,
+  "sha": {
+   "0": "b0311ea19f8ecb487f46d0159b6f1746503188f8585a7f1abf3e5fb54b325430",
+   "28": "a1921fe78b6236d62ae399cb9290ad34b7df7ed31a36db2d75faf7826d72272d",
+   "39": "b0311ea19f8ecb487f46d0159b6f1746503188f8585a7f1abf3e5fb54b325430",
+   "168": "1d0a6d94dca97ba356a93f3f7f463ef9de5c6f5e5799e1208b2101fd24615be8",
+   "179": "b0311ea19f8ecb487f46d0159b6f1746503188f8585a7f1abf3e5fb54b325430"
+  }
+ },
+ "Fpmf": {
+  "bones": 17,
+  "verts": 31087,
+  "returnMM": 0.0,
+  "editMM": 12.220807075500488,
+  "resetMM": 0.0,
+  "reverseBytes": true,
+  "sha": {
+   "0": "8ef982b50a3842e4508ec75d85c4f3b4ac81932b3923f092e9b84319a5c51184",
+   "28": "6b0e466b29f0db04a84a0cbb048c4f51688db17cee00fe0bcfc767b4628b41b8",
+   "39": "8ef982b50a3842e4508ec75d85c4f3b4ac81932b3923f092e9b84319a5c51184",
+   "168": "3b7ea8ea73c83d64dcd37af78ffb5d035db354f66d54c4fbd1ad01ea110dbed5",
+   "179": "8ef982b50a3842e4508ec75d85c4f3b4ac81932b3923f092e9b84319a5c51184"
+  }
+ },
+ "Fph": {
+  "bones": 17,
+  "verts": 31075,
+  "returnMM": 0.0,
+  "editMM": 12.225564002990723,
+  "resetMM": 0.0,
+  "reverseBytes": true,
+  "sha": {
+   "0": "752e730ea5427a7789d28287d89bde2cec588aa88d96fd2103df27507959e24a",
+   "28": "70d51dd8ded3997612979fc8dccd1687ccc6883f1f77ce56d7f2690d5ed44048",
+   "39": "752e730ea5427a7789d28287d89bde2cec588aa88d96fd2103df27507959e24a",
+   "168": "768b106965d20ec5ebbdd93f5e6060fa24c9777b6e37087d21062899075a3960",
+   "179": "752e730ea5427a7789d28287d89bde2cec588aa88d96fd2103df27507959e24a"
+  }
+ },
+ "Fpl": {
+  "bones": 17,
+  "verts": 31071,
+  "returnMM": 0.0,
+  "editMM": 12.227364540100098,
+  "resetMM": 0.0,
+  "reverseBytes": true,
+  "sha": {
+   "0": "6617e52be774c25824abfe385752295a9b991c26c88db501a1c5b0250224d6e0",
+   "28": "684666fbff4f1eb3c9fbc45718e96b24747447ef4b1398aead8fad4dcb7abec0",
+   "39": "6617e52be774c25824abfe385752295a9b991c26c88db501a1c5b0250224d6e0",
+   "168": "e86d1737ca10fcb886b44ae1f710b6b895c91775f58a8928f6cc081103ffc305",
+   "179": "6617e52be774c25824abfe385752295a9b991c26c88db501a1c5b0250224d6e0"
+  }
+ }
+}

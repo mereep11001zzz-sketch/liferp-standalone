@@ -1,0 +1,22 @@
+{
+ "M": {
+  "changed": [
+   "Biceps long.L",
+   "Biceps short.L",
+   "Brachialis.L"
+  ],
+  "unchanged": 182,
+  "attachments": 0.0,
+  "pivot": 0.0
+ },
+ "F": {
+  "changed": [
+   "Biceps long.L",
+   "Biceps short.L",
+   "Brachialis.L"
+  ],
+  "unchanged": 188,
+  "attachments": 0.0,
+  "pivot": 0.0
+ }
+}

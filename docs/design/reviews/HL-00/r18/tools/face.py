@@ -99,4 +99,3 @@ def driven(r,v,weights,shapes):
  weights['Mandible']=head*jaw;weights['Cranium']=head*(1-jaw)
 if __name__=='__main__':
  for k in sys.argv[1:]:finish(k)
-

@@ -1,0 +1,262 @@
+{
+ "Fz": {
+  "angle": [
+   90.00002316996225,
+   127.00000799173803
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033069063,
+  "floorRange": [
+   -0.01673953,
+   -0.016563987
+  ],
+  "globeClearance": 1.3323554992675781,
+  "halfFloor": [
+   -0.016682127,
+   -0.01658804
+  ],
+  "halfPairs": 0.0,
+  "maxAnchor": 0.0005614540380507859,
+  "maxBoneMM": 0.00046959649438349516,
+  "maxHold": 0.7863903705722883,
+  "minSphere": 0.08021705153127812,
+  "n": 36,
+  "peakSoleDuringSquat": 0.0003291724,
+  "selfPairs": 0.0
+ },
+ "FzFar": {
+  "boneMax": 0.0,
+  "maxHold": 0.7863903705722883,
+  "minSphere": 0.08021705153127812,
+  "p95mm": 3.5973668098449707,
+  "peakmm": 23.967302322387695,
+  "selfPairs": 0.0,
+  "soleDelta": 0.0,
+  "total": 42820.0
+ },
+ "FzNear": {
+  "boneMax": 0.0,
+  "maxHold": 0.7863903705722883,
+  "minSphere": 0.08021705153127812,
+  "p95mm": 1.1260371208190918,
+  "peakmm": 7.884756565093994,
+  "selfPairs": 0.0,
+  "soleDelta": 0.0,
+  "total": 85260.0
+ },
+ "Fzf": {
+  "angle": [
+   90.00002316996225,
+   127.00000799173803
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033069063,
+  "floorRange": [
+   -0.016637208,
+   -0.016563987
+  ],
+  "globeClearance": 1.3323554992675781,
+  "maxBoneMM": 0.00046959649438349516,
+  "n": 11,
+  "peakSoleDuringSquat": 0.00028312253,
+  "selfPairs": 0.0
+ },
+ "Fzm": {
+  "angle": [
+   90.00002316996225,
+   127.00000799173803
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033069063,
+  "floorRange": [
+   -0.016637208,
+   -0.016563987
+  ],
+  "globeClearance": 1.3323554992675781,
+  "maxBoneMM": 0.00046959649438349516,
+  "n": 11,
+  "peakSoleDuringSquat": 0.00028312253,
+  "selfPairs": 0.0
+ },
+ "Fzr": {
+  "angle": [
+   90.0,
+   127.00000877051272
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033067122,
+  "floorRange": [
+   -0.01660486,
+   -0.0164539
+  ],
+  "globeClearance": 1.3323583602905273,
+  "maxBoneMM": 0.002411737451780027,
+  "n": 11,
+  "peakSoleDuringSquat": 0.001638456,
+  "selfPairs": 2.0
+ },
+ "Fzs": {
+  "angle": [
+   90.0,
+   126.99999755315021
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033185203,
+  "floorRange": [
+   -0.02054296,
+   -0.020376192
+  ],
+  "globeClearance": 1.3323659896850586,
+  "maxBoneMM": 0.008051833734782576,
+  "n": 11,
+  "peakSoleDuringSquat": 0.006105872,
+  "selfPairs": 0.0
+ },
+ "Fzt": {
+  "angle": [
+   90.0,
+   127.00000509596134
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033183273,
+  "floorRange": [
+   -0.02740375,
+   -0.027357752
+  ],
+  "globeClearance": 1.3323659896850586,
+  "maxBoneMM": 0.0019335589798856745,
+  "n": 11,
+  "peakSoleDuringSquat": 0.0014203218,
+  "selfPairs": 0.0
+ },
+ "Mz": {
+  "angle": [
+   90.0,
+   131.9999878802697
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033065185,
+  "floorRange": [
+   -0.02418218,
+   -0.023925105
+  ],
+  "globeClearance": 1.2709980010986328,
+  "halfFloor": [
+   -0.024141409,
+   -0.023974078
+  ],
+  "halfPairs": 0.0,
+  "maxAnchor": 0.0007439905279297318,
+  "maxBoneMM": 0.0011997746844940593,
+  "maxHold": 0.45485193949962976,
+  "minSphere": 0.03172092275631755,
+  "n": 36,
+  "peakSoleDuringSquat": 0.00066584686,
+  "selfPairs": 0.0
+ },
+ "MzFar": {
+  "boneMax": 0.0,
+  "maxHold": 0.45485193949962976,
+  "minSphere": 0.03172092275631755,
+  "p95mm": 3.8619496226310743,
+  "peakmm": 13.986464500427246,
+  "selfPairs": 0.0,
+  "soleDelta": 0.0,
+  "total": 41998.0
+ },
+ "MzNear": {
+  "boneMax": 0.0,
+  "maxHold": 0.45485193949962976,
+  "minSphere": 0.03172092275631755,
+  "p95mm": 1.0595099925994875,
+  "peakmm": 5.1791672706604,
+  "selfPairs": 0.0,
+  "soleDelta": 0.0,
+  "total": 87370.0
+ },
+ "Mzf": {
+  "angle": [
+   90.0,
+   131.9999878802697
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033065185,
+  "floorRange": [
+   -0.024052788,
+   -0.024048053
+  ],
+  "globeClearance": 1.2709980010986328,
+  "maxBoneMM": 0.0011997746844940593,
+  "n": 11,
+  "peakSoleDuringSquat": 0.00066584686,
+  "selfPairs": 0.0
+ },
+ "Mzm": {
+  "angle": [
+   90.0,
+   131.9999878802697
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033065185,
+  "floorRange": [
+   -0.024052788,
+   -0.024048053
+  ],
+  "globeClearance": 1.2709980010986328,
+  "maxBoneMM": 0.0011997746844940593,
+  "n": 11,
+  "peakSoleDuringSquat": 0.00066584686,
+  "selfPairs": 0.0
+ },
+ "Mzr": {
+  "angle": [
+   90.0,
+   131.99999303049356
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033065185,
+  "floorRange": [
+   -0.024100542,
+   -0.024080658
+  ],
+  "globeClearance": 1.2709999084472656,
+  "maxBoneMM": 0.00040942068216054395,
+  "n": 11,
+  "peakSoleDuringSquat": 0.0004751098,
+  "selfPairs": 0.0
+ },
+ "Mzs": {
+  "angle": [
+   90.00002210069326,
+   131.99999593827252
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033065185,
+  "floorRange": [
+   -0.039474465,
+   -0.039426174
+  ],
+  "globeClearance": 1.2710065841674805,
+  "maxBoneMM": 0.003529456455737545,
+  "n": 11,
+  "peakSoleDuringSquat": 0.0020090963,
+  "selfPairs": 0.0
+ },
+ "Mzt": {
+  "angle": [
+   90.0,
+   132.00000365436586
+  ],
+  "bridge": 0.0,
+  "closedGap": 0.033183273,
+  "floorRange": [
+   -0.039702706,
+   -0.039569102
+  ],
+  "globeClearance": 1.2709894180297852,
+  "maxBoneMM": 0.001731715503808573,
+  "n": 11,
+  "peakSoleDuringSquat": 0.0008326803,
+  "selfPairs": 0.0
+ }
+}

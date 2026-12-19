@@ -96,4 +96,3 @@ def core(r):
   r.belly('Triceps lateral',arm(10,12,.18),arm(8,16,1.028),(s*10,13,2),22,22,16,.34)
   r.belly('Triceps deep',arm(-6,6,.23),arm(-8,14,1.03),(-3*s,13,1),24,20,21,.33)
  r.tag=''
-

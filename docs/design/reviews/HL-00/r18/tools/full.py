@@ -18,6 +18,7 @@ def build(k):
    i=np.arange(1,m-1);cap=np.c_[0*i,i+1,i];tri.extend([cap,cap[:,::-1]+(h-1)*m])
    ob=mesh(n,layers[l-1 if role!=-1 else -1],a.reshape(-1,3),np.vstack(tri),l);ob['blend_mm']=blend;ob['role']=role
  g=np.load(d/'bed.npz');mesh('Interface before mantle',group('06 Deep surface',True),g['v'],g['t'],3)
+ from tracking import tracking
+ tracking(k,arm)
  write(k[0])
 for k in sys.argv[sys.argv.index('--')+1:]:build(k)
-

@@ -38,4 +38,3 @@ def head(r):
   r.bulb('Tragus',3,a(x+11,-6,-20),(5,4,6),4)
   r.bulb('Scapha',3,a(x+17,15,1),(5,6,11),2,-1)
  r.tag=''
-
