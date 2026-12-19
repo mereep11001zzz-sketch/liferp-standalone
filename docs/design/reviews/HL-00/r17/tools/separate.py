@@ -16,7 +16,7 @@ def legs(r,i):
   # Independent broad sagittal and coronal rotations. Share vertical motion over the pubic arch only.
   roll=S(B,-79,190)
   sagittal=roll*S(lateral,0,70)
-  coronal=roll*(S(lateral,0,37)+(1-S(lateral,0,37))*S(B,101,228)*S(lateral,0,1.1))
+  coronal=roll*(S(lateral,0,37)+(1-S(lateral,0,37))*S(B,104,147)*S(lateral,0,.31))
   rv=np.deg2rad([-43*single*(side>0),-side*(17*open+6*single*(side>0)),0])
   p=spin(q,H,a(rv[0],0,0),sagittal)
   delta=spin(p,H,a(0,rv[1],0),coronal)-p

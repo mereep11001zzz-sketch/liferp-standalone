@@ -42,6 +42,7 @@ def raise_arm(rig,amp,n=1):
   f= f*S(lat,-135,-67)
   f=ratio*underside+(1-underside)*q[sub]
   f=np.maximum(f,S(chord,-30,42)*S(h,-68,90)*S(lat,-71,15))
+  f*=S(lat,-125,-51)
   q[sub]=f+(q[sub]-f)*S(h,160,207)
   ids=np.where(q>1.e-6)[0];m=q[ids,None]
   # Linear sliding for the underside keeps the axillary floor at the cage.
@@ -79,7 +80,7 @@ def raise_arm(rig,amp,n=1):
  x,y,z=v.T
  region=S(abs(x),rig.r.sp-120,rig.r.sp-35)*S(rig.r.joint-z,-99,-32)*S(rig.r.joint-z,215,126)*S(abs(x),rig.r.sp+164,rig.r.sp+78)
  # Stabilize only the transported patch when its triangles have compressed on the two sides of the cap.
- for _ in range(11):out+=(amp*.61*region)[:,None]*(rig.B@out-out)
+ for _ in range(15):out+=(amp*.61*region)[:,None]*(rig.B@out-out)
  return (out if amp else v.copy()),record
 if __name__=='__main__':
  from motion import Rig,extras

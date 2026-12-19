@@ -55,4 +55,5 @@ def run(k):
  write(out/'data'/(k+'-pivots.json'),track)
  with (out/'data'/(k+'-move.csv')).open('w',newline='') as fp:
   a1=csv.writer(fp);a1.writerow('frame track command maxDelta boneErr chairGap lidGap globeClear padL padR'.split());a1.writerows(rows)
-for k in sys.argv[1:]:run(k)
+if __name__=='__main__':
+ for k in sys.argv[1:]:run(k)

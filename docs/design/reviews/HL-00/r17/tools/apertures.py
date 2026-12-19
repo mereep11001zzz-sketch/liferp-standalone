@@ -68,10 +68,19 @@ def patch(p,Y,lip=False,blink=0,smile=0,jaw=0):
   arch=abs(s)**1.42
   edge=line+blink*seam+(1-blink)*np.where(s>0,up,low)+smile*arch*(.58-.36*np.sign(s)*(1-blink))+.014*s
   z=z*(1-i)+edge*i
-  front=Y-np.sqrt(np.maximum(8.8,13.10**2-.80*x*x-.96*z*z))-G(abs(c)-.97,.32)*(1.8-1.*c*sgn)
+  # In the final phase both lids occupy a common chart. Its rim is parameterized by x, not the angle on the outer ring.
+  d0=.5*(m['canthi'][0]+m['canthi'][1]);slope=(m['canthi'][1]-m['canthi'][0])*.5
+  xcoord=x*sgn/l
+  close=d0+slope*xcoord-.66*(1-xcoord*xcoord)+smile*.33*(1-xcoord*xcoord)
+  joined=close+b*s*(1-i)+.018*np.tanh(21*s)
+  z+=S(blink,0,.50)*S(i,.56,.88)*(d0+slope*xcoord-line*i)
+  z+=S(blink,.35,1.)*S(i,.19,.78)*(joined-z)
+  front=Y-np.sqrt(np.maximum(8.8,13.10**2-(.80-.08*S(blink,0,.5))*x*x-.96*z*z))-G(abs(c)-.97,.32)*(1.8-1.*c*sgn)
   y=base*(1-weight)+front*weight-0.8*np.sin(i*np.pi)
   y+=S(np.hypot(x,z),15.2,11.6)*np.minimum(front-.17-y,0)
   y+=.61*G(i-.47,.14)*np.maximum(s,0)*(1-blink)-.44*G(i-.82,.15)*abs(s)
+  shell=Y-np.sqrt(np.maximum(5.,13.32**2-(.79-.07*S(blink,0,.5))*x*x-.96*z*z))-.58-.082*(xcoord-1)**2
+  y+=S(blink,.57,1)*S(i,.41,.84)*(shell-y)
  else:
   m=p['profile'];d=P([0,.26,.51,.75,1],m['angle'][::-1])(abs(c))
   z=z*(1-i)+i*(d+.025*s-jaw*abs(s)**.86*np.where(s>0,1.,11.2))
