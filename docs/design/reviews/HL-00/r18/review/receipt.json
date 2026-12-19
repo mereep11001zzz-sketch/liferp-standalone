@@ -1,0 +1,63 @@
+{
+ "commit": "3a5aee347bf5988f009d95da85e970e1151b04e2",
+ "counts": {
+  "payload": 302,
+  "bytes": 392760938,
+  "blender": 10,
+  "png": 171,
+  "mp4": 8,
+  "frames": 220
+ },
+ "readback": {
+  "FzFar": {
+   "sets": 1,
+   "allReversed": true,
+   "maxResetMM": 0.0
+  },
+  "FzNear": {
+   "sets": 1,
+   "allReversed": true,
+   "maxResetMM": 0.0
+  },
+  "HL-00_r18_F": {
+   "sets": 1,
+   "allReversed": true,
+   "maxResetMM": 0.0
+  },
+  "HL-00_r18_M": {
+   "sets": 1,
+   "allReversed": true,
+   "maxResetMM": 0.0
+  },
+  "HL-00_r18_people_F": {
+   "sets": 6,
+   "allReversed": true,
+   "maxResetMM": 0.0
+  },
+  "HL-00_r18_people_M": {
+   "sets": 6,
+   "allReversed": true,
+   "maxResetMM": 0.0
+  },
+  "HL-00_r18_proof_F": {
+   "sets": 6,
+   "allReversed": true,
+   "maxResetMM": 0.0
+  },
+  "HL-00_r18_proof_M": {
+   "sets": 6,
+   "allReversed": true,
+   "maxResetMM": 0.0
+  },
+  "MzFar": {
+   "sets": 1,
+   "allReversed": true,
+   "maxResetMM": 0.0
+  },
+  "MzNear": {
+   "sets": 1,
+   "allReversed": true,
+   "maxResetMM": 0.0
+  }
+ }
+}

@@ -1,3 +1,11 @@
+# LIVS ｜ HL-00 r18　成人素体の部分提出
+
+[![M・F全身](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/3a5aee347bf5988f009d95da85e970e1151b04e2/docs/design/reviews/HL-00/r18/views/overview.png)](docs/design/reviews/HL-00/r18/README.md)
+
+[全身と動作](docs/design/reviews/HL-00/r18/README.md)　[編集原本・軽量版](docs/design/reviews/HL-00/r18/review/masters.md)　[全成果物](docs/design/reviews/HL-00/r18/review/INDEX.md)　[未達と再現条件](docs/design/reviews/HL-00/r18/verification.md)
+
+---
+
 # LIVS ｜ HL-00 r17　成人素体の部分提出
 
 [![男女全身・共通縮尺](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/77ae8173618fdcc5fa073fc5af885229f5eaa313/docs/design/reviews/HL-00/r17/views/overview.png)](docs/design/reviews/HL-00/r17/README.md)
