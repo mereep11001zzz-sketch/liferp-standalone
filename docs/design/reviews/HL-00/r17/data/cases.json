@@ -1,0 +1,18 @@
+{
+ "": {},
+ "a": {}, "b": {}, "c": {},
+ "short":{"height":-72,"leg":-28,"arm":-22},
+ "tall":{"height":78,"leg":51,"arm":19},
+ "longleg":{"leg":38},
+ "frame":{"shoulder":30,"ribs":18,"depth":14,"pelvis":-15},
+ "build":{"upper":1.8,"quad":1.45,"abs":1.48},
+ "lean":{"abs":1.48,"adipose":0.46},
+ "covered":{"abs":1.48,"adipose":2.25},
+ "low":{"abs":1.48,"adipose":2.25,"lower":1},
+ "small":{"bust":-0.87,"local":-2},
+ "large":{"bust":0.9,"local":2},
+ "thigh":{"quad":1.56},
+ "fit":{"thigh":5.6},
+ "mix":{"height":-50,"leg":-34,"arm":-19,"shoulder":19,"pelvis":11,"upper":1.35,"abs":1.15,"nose":1.4,"adipose":1.26},
+ "e":{},"d":{}, "deep":{"inner":1}, "coat":{"thigh":10.6}
+}
