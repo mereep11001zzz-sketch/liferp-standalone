@@ -1,0 +1,50 @@
+{
+ "M": {
+  "bed": [
+   true,
+   true
+  ],
+  "dense": [
+   true,
+   true
+  ],
+  "base": [
+   true,
+   true
+  ],
+  "rest": [
+   true,
+   true
+  ],
+  "portrait": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "F": {
+  "bed": [
+   true,
+   true
+  ],
+  "dense": [
+   true,
+   true
+  ],
+  "base": [
+   true,
+   true
+  ],
+  "rest": [
+   true,
+   true
+  ],
+  "portrait": [
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

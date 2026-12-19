@@ -63,12 +63,14 @@ def record(k):
  return rows
 if __name__=='__main__':
  keys=['Ma','Mz','Mzdeep','Fa','Fz','Fzdeep']
+ if '--new-only' in sys.argv:keys=['Mz','Mzdeep','Fz','Fzdeep']
  rows=[]
  for n in keys:
   print(n,flush=True);rows.extend(record(n))
  with (out/'data/medial.csv').open('w',newline='') as f:
   w=csv.writer(f);w.writerow('case sample lowestBridge centralFaces crossings125 gap125 crossings160 gap160 crossings202 gap202'.split());w.writerows(rows)
  for n,ids in [('split',['Ma','Mz','Fa','Fz']),('below',['Mz','Mzdeep','Fz','Fzdeep'])]:
+  if n=='split' and '--new-only' in sys.argv:continue
   (work/n).mkdir(exist_ok=True)
   for i in range(32):
    jobs.append([str(work/n/('%03d'%i)),[[k,'hip/%03d'%i,0 if n=='split' else 27,0,0,798 if k[0]=='M' else 736,0 if n=='split' else -24] for k in ids],576,550,389])
