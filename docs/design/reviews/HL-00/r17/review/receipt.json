@@ -1,0 +1,114 @@
+{
+ "branch": "codex/hl-00-review",
+ "payload": "77ae8173618fdcc5fa073fc5af885229f5eaa313",
+ "base": "cf45e496dd68ff0c71edbb3835eb29ef182c45cd",
+ "files": 422,
+ "bytes": 785182603,
+ "fullBlends": [
+  {
+   "path": "HL-00_r17_F.blend",
+   "bytes": "236367078",
+   "sha256": "d13793287b24df8967601cb18ff46478db48ec0f9c89e829e8723076aded20ad",
+   "download_url": "https://media.githubusercontent.com/media/mereep11001zzz-sketch/livs/77ae8173618fdcc5fa073fc5af885229f5eaa313/docs/design/reviews/HL-00/r17/HL-00_r17_F.blend"
+  },
+  {
+   "path": "HL-00_r17_M.blend",
+   "bytes": "222720355",
+   "sha256": "63036742c7f7bfee870854b13844f6ad0c0da5be467c8e891e6580fa3edae6fc",
+   "download_url": "https://media.githubusercontent.com/media/mereep11001zzz-sketch/livs/77ae8173618fdcc5fa073fc5af885229f5eaa313/docs/design/reviews/HL-00/r17/HL-00_r17_M.blend"
+  }
+ ],
+ "reopen": [
+  {
+   "master": "HL-00_r17_M.blend",
+   "version": "4.4.0",
+   "internal": 488,
+   "trials": 12,
+   "vertices": 102222,
+   "frames": 172,
+   "maxDev_mm": 0.00014950498918354357,
+   "moved_mm": 778.1786499023438,
+   "restore_mm": 0.0,
+   "dependencies": 0
+  },
+  {
+   "master": "HL-00_r17_F.blend",
+   "version": "4.4.0",
+   "internal": 494,
+   "trials": 14,
+   "vertices": 102316,
+   "frames": 172,
+   "maxDev_mm": 0.000139849111784541,
+   "moved_mm": 696.021484375,
+   "restore_mm": 0.0,
+   "dependencies": 0
+  }
+ ],
+ "checkedGLB_and_cache": {
+  "F-far": [
+   15,
+   92490,
+   4276,
+   93
+  ],
+  "F-near": [
+   15,
+   110340,
+   9140,
+   93
+  ],
+  "M-far": [
+   15,
+   95998,
+   4276,
+   93
+  ],
+  "M-near": [
+   15,
+   110808,
+   9140,
+   93
+  ]
+ },
+ "png": 261,
+ "video": [
+  {
+   "name": "motion/arms.mp4",
+   "decoded": "20"
+  },
+  {
+   "name": "motion/axilla.mp4",
+   "decoded": "20"
+  },
+  {
+   "name": "motion/below.mp4",
+   "decoded": "32"
+  },
+  {
+   "name": "motion/face.mp4",
+   "decoded": "40"
+  },
+  {
+   "name": "motion/hand.mp4",
+   "decoded": "40"
+  },
+  {
+   "name": "motion/legs.mp4",
+   "decoded": "40"
+  },
+  {
+   "name": "motion/lift.mp4",
+   "decoded": "20"
+  },
+  {
+   "name": "motion/palms.mp4",
+   "decoded": "40"
+  },
+  {
+   "name": "motion/split.mp4",
+   "decoded": "32"
+  }
+ ],
+ "iphone": "Not tested",
+ "game": "Not tested"
+}

@@ -1,3 +1,13 @@
+# LIVS ｜ HL-00 r17　成人素体の部分提出
+
+[![男女全身・共通縮尺](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/77ae8173618fdcc5fa073fc5af885229f5eaa313/docs/design/reviews/HL-00/r17/views/overview.png)](docs/design/reviews/HL-00/r17/README.md)
+
+[レビュー入口・大判・動画](docs/design/reviews/HL-00/r17/README.md)　[原本2件](docs/design/reviews/HL-00/r17/review/masters.md)　[全成果物](docs/design/reviews/HL-00/r17/review/INDEX.md)　[判定と残件](docs/design/reviews/HL-00/r17/verification.md)
+
+股下の橋は解消。脇・顔・握りに未達が残るため標準候補は不合格。以下は以前の記録。
+
+---
+
 # LIVS ｜ HL-00 r16　成人全身の部分提出
 
 [![皮膚つきの男女全身](https://raw.githubusercontent.com/mereep11001zzz-sketch/livs/27d50f4a8d1f397bef135c4253c891db60d83173/docs/design/reviews/HL-00/r16/views/overview.png)](docs/design/reviews/HL-00/r16/README.md)
