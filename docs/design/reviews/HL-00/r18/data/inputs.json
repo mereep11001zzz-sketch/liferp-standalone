@@ -1,0 +1,55 @@
+{
+ "p": {},
+ "pm": {
+  "flex": 1,
+  "rectus": 1
+ },
+ "pf": {
+  "armCoat": 1,
+  "waistCoat": 1
+ },
+ "pmf": {
+  "flex": 1,
+  "rectus": 1,
+  "armCoat": 1,
+  "waistCoat": 1
+ },
+ "ph": {
+  "flex": 0.5,
+  "rectus": 0.5,
+  "armCoat": 0.5,
+  "waistCoat": 0.5
+ },
+ "pl": {
+  "left": 1
+ },
+ "z": {},
+ "zs": {
+  "leg": -39,
+  "trunk": -26,
+  "arm": -26,
+  "shoulder": 9,
+  "basin": 5
+ },
+ "zt": {
+  "leg": 55,
+  "trunk": 20,
+  "arm": 25,
+  "shoulder": -10,
+  "breadth": -7,
+  "depth": -6
+ },
+ "zr": {
+  "leg": 31,
+  "trunk": -31
+ },
+ "zm": {
+  "left": 1,
+  "rectus": 1
+ },
+ "zf": {
+  "armCoat": 0.72,
+  "waistCoat": 0.84,
+  "chest": 0.8
+ }
+}
